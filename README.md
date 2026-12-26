@@ -70,6 +70,7 @@ If the sheet cannot be reached, the page uses the copies in `data/`, saved on De
 | `data/` | Saved copies of the two data tables |
 | `sometimes_not_enough_graph.html`, `often_not_enough_graph.html`, `stacked_graph.html`, `piechart.html` | The original charts, made for embedding in another site |
 | `CITATION.cff` | Citation details |
+| `LICENSE` | GNU General Public License v3.0 |
 
 ### Key Insights
 - Food insufficiency can be examined through both moderate ("sometimes") and severe ("often") categories.
@@ -100,3 +101,7 @@ This dashboard serves as a tool for monitoring food insecurity trends and suppor
 ## Research methods disclosure
 
 During the preparation of this page, Complexity Group used Claude (Claude Opus 5.6, Anthropic) on December 26, 2026 to assist with designing the page layout and charts, writing the HTML, CSS and JavaScript code, checking the data against the Census Bureau's published tables, and drafting the explanatory text. After using this tool, the author reviewed, edited, and validated all code and outputs and takes full responsibility for the final product.
+
+## License
+
+GNU General Public License v3.0 only (SPDX: `GPL-3.0-only`). See `LICENSE`. The license does not cover the source data or the built-in typefaces, which remain under their own terms.
