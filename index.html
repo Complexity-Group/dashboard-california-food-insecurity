@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>California's Food Insecurity</title>
+<meta name="description" content="How many California adults sometimes or often did not have enough to eat in 2024, by severity, race and age.">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="top"><div class="bar"><a class="mark" href="#title">California's Food Insecurity</a><nav aria-label="Page sections"><a href="#trend">Trend</a><a href="#who">Who</a><a href="#data">Data</a><a href="#cite">Cite</a></nav></div></div>
+<header class="hero w">
+<h1 id="title"><span>California's</span><span class="it">Food Insecurity</span></h1>
+<p>How many adults said their household sometimes or often did not have enough to eat in the past seven days, from January to September 2024.</p>
+</header>
+<main>
+<div class="line"></div>
+<div class="intro w">
+<p class="eyebrow" id="when">Latest survey period</p>
+<h2 class="big" id="headline">California adults without enough to eat</h2>
+<p id="lede"></p>
+</div>
+<div class="frame">
+<section class="kpis line" id="kpis" aria-live="polite"></section>
+<section class="sec line" id="trend"><div class="hd"><p class="eyebrow"><b>01</b>Trend</p><h2>Total without enough to eat</h2><p class="sub">Millions of adults, by the end date of each four-week survey period.</p><div class="key"><span><i style="background:var(--sometimes)"></i>Sometimes not enough</span><span><i style="background:var(--often)"></i>Often not enough</span></div></div><div class="bd"><div class="chart" id="c-both"></div></div></section>
+<div class="two">
+<section class="sec line"><div class="hd"><p class="eyebrow"><b>02</b>Moderate</p><h2>Sometimes not enough</h2><p class="sub">Millions of adults.</p><div class="key"><span><i style="background:var(--sometimes)"></i>Each period</span><span><i class="dash"></i>Three-period average</span></div></div><div class="bd"><div class="chart" id="c-sometimes"></div></div></section>
+<section class="sec line"><div class="hd"><p class="eyebrow"><b>03</b>Severe</p><h2>Often not enough</h2><p class="sub">Millions of adults, on the same scale as “Sometimes not enough”.</p><div class="key"><span><i style="background:var(--often)"></i>Each period</span><span><i class="dash"></i>Three-period average</span></div></div><div class="bd"><div class="chart" id="c-often"></div></div></section>
+</div>
+<div class="two" id="who">
+<section class="sec line"><div class="hd"><p class="eyebrow"><b>04</b>Who</p><h2>By race and ethnicity</h2><p class="sub">Adults who sometimes or often did not have enough to eat, August 20 to September 16, 2024.</p></div><div class="bd"><div id="g-race"></div></div></section>
+<section class="sec line"><div class="hd"><p class="eyebrow"><b>05</b>Who</p><h2>By age</h2><p class="sub">The same adults and period, by age group.</p></div><div class="bd"><div id="g-age"></div></div></section>
+</div>
+<section class="sec line" id="data"><div class="hd"><p class="eyebrow"><b>06</b>Data</p><h2>All figures</h2><p class="sub">Millions of adults.</p><button class="csv" type="button" id="csv">Download data (CSV)</button></div><div class="bd"><div class="tblwrap"><table id="tbl"></table></div><p class="status" id="status" role="status">Loading data</p></div></section>
+</div>
+<div class="end line"></div>
+</main>
+<footer>
+<dl class="frame">
+<div class="f line"><dt>How to read this</dt><dd><p>These are survey estimates, so small changes between periods may not be real. The Census Bureau calls the data experimental and warns that errors can be large for smaller groups. Between 2.8 and 4.9 million California adults per period did not answer the food question, and they are not counted here.</p></dd></div>
+<div class="f line"><dt>Groups</dt><dd><p>The race and age charts show numbers of people, not rates. A larger group can have more people affected even if its risk is lower.</p></dd></div>
+<div class="f line"><dt>Terms</dt><dd><p>The survey measures food insufficiency: whether a household had enough to eat. This is narrower than food insecurity, which also covers worry about food and its quality.</p></dd></div>
+<div class="f line" id="cite"><dt>How to cite</dt><dd><p>Complexity Group. (2026). <em>California's Food Insecurity</em> [Interactive dashboard]. <a href="https://complexity-group.github.io/dashboard-california-food-insecurity/">https://complexity-group.github.io/<wbr>dashboard-california-food-insecurity/</a></p></dd></div>
+<div class="f line" id="disclosure"><dt>Research methods disclosure</dt><dd><p>During the preparation of this page, Complexity Group used Claude (Claude Opus 5.6, Anthropic) on December 26, 2026 to assist with designing the page layout and charts, writing the HTML, CSS and JavaScript code, checking the data against the Census Bureau's published tables, and drafting the explanatory text. After using this tool, the author reviewed, edited, and validated all code and outputs and takes full responsibility for the final product.</p></dd></div>
+<div class="f line"><dt>Sources</dt><dd><p>US Census Bureau, <a href="https://www.census.gov/programs-surveys/household-pulse-survey/data/tables.2024.html">Household Pulse Survey</a>, 2024, cycles 1 to 9, Food Table 1, California. The charts read a Google Sheet kept by Complexity Group. If it cannot be reached, they use a copy saved on December 26, 2026.</p></dd></div>
+<div class="f line"><dt>Code</dt><dd><p><a href="https://github.com/Complexity-Group/dashboard-california-food-insecurity">Source code and data</a>. See also <a href="https://complexity-group.github.io/dashboard-california-ecological-footprint/">California&#39;s Ecological Footprint</a> and <a href="https://complexity-group.github.io/dashboard-california-sustainable-population-per-ecoregion/">California ecoregion capacity</a>.</p></dd></div>
+</dl>
+<div class="end line"></div>
+</footer>
+<div id="tip" role="tooltip"></div>
+<noscript>This page needs JavaScript.</noscript>
+<script src="app.js"></script>
+</body>
+</html>

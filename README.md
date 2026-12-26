@@ -1,4 +1,7 @@
 # Food Insufficiency Trends Dashboard
+
+**Live dashboard:** https://complexity-group.github.io/dashboard-california-food-insecurity/
+
 ## Overview
 
 This dashboard visualizes trends in food insufficiency over time using three interactive charts. The data is displayed in millions of people and highlights how many individuals reported having sometimes not enough food, often not enough food, and the combined total of both categories.
@@ -55,6 +58,19 @@ The dashboard retrieves data from a published Google Sheets CSV file and automat
 
 Data values are measured in millions of persons.
 
+The figures come from the US Census Bureau's [Household Pulse Survey](https://www.census.gov/programs-surveys/household-pulse-survey/data/tables.2024.html), 2024, cycles 1 to 9, Food Table 1, California. They count adults aged 18 and over whose household sometimes or often did not have enough to eat in the past seven days. The sheet lists the first period as ending February 24, 2024; the Census Bureau's date is February 5, and the page uses that.
+
+If the sheet cannot be reached, the page uses the copies in `data/`, saved on December 26, 2026.
+
+### Files
+
+| File | Contents |
+|---|---|
+| `index.html`, `app.js`, `styles.css` | The dashboard page. No outside libraries. The Newsreader and Manrope typefaces are built in ([SIL Open Font License 1.1](https://openfontlicense.org)). |
+| `data/` | Saved copies of the two data tables |
+| `sometimes_not_enough_graph.html`, `often_not_enough_graph.html`, `stacked_graph.html`, `piechart.html` | The original charts, made for embedding in another site |
+| `CITATION.cff` | Citation details |
+
 ### Key Insights
 - Food insufficiency can be examined through both moderate ("sometimes") and severe ("often") categories.
 - Trend lines help identify long-term patterns beyond month-to-month fluctuations.
@@ -65,7 +81,7 @@ Data values are measured in millions of persons.
 - HTML5
 - CSS3
 - JavaScript
-- Chart.js 4.4.1
+- Chart.js 4.4.1 (original embedded charts only)
 - Google Sheets CSV Data Source
 
 ### Accessibility & Responsiveness
@@ -76,3 +92,11 @@ The dashboard is designed to:
 - Present data in a clear and visually accessible format
 
 This dashboard serves as a tool for monitoring food insecurity trends and supporting data-driven discussions around hunger and food access.
+
+## How to cite
+
+> Complexity Group. (2026). *California's Food Insecurity* [Interactive dashboard]. https://complexity-group.github.io/dashboard-california-food-insecurity/
+
+## Research methods disclosure
+
+During the preparation of this page, Complexity Group used Claude (Claude Opus 5.6, Anthropic) on December 26, 2026 to assist with designing the page layout and charts, writing the HTML, CSS and JavaScript code, checking the data against the Census Bureau's published tables, and drafting the explanatory text. After using this tool, the author reviewed, edited, and validated all code and outputs and takes full responsibility for the final product.
