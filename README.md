@@ -69,6 +69,7 @@ If the sheet cannot be reached, the page uses the copies in `data/`, saved on De
 | `index.html`, `app.js`, `styles.css` | The dashboard page. No outside libraries. The Newsreader and Manrope typefaces are built in ([SIL Open Font License 1.1](https://openfontlicense.org)). |
 | `data/` | Saved copies of the two data tables |
 | `sometimes_not_enough_graph.html`, `often_not_enough_graph.html`, `stacked_graph.html`, `piechart.html` | The original charts, made for embedding in another site |
+| `team/` | Photos of the development team, shown on the live page |
 | `CITATION.cff` | Citation details |
 | `LICENSE` | GNU General Public License v3.0 |
 
@@ -94,6 +95,12 @@ The dashboard is designed to:
 
 This dashboard serves as a tool for monitoring food insecurity trends and supporting data-driven discussions around hunger and food access.
 
+## Dashboard Development Team
+
+**Principal Investigator:** [Dr. Garry Sotnik](https://www.linkedin.com/in/garry-sotnik/)
+
+**Developer:** [Sedin Basic](https://www.linkedin.com/in/sedinbasic/)
+
 ## How to cite
 
 > Complexity Group. (2026). *California's Food Insecurity* [Interactive dashboard]. https://complexity-group.github.io/dashboard-california-food-insecurity/
@@ -104,4 +111,4 @@ During the preparation of this page, Complexity Group used Claude (Claude Opus 5
 
 ## License
 
-GNU General Public License v3.0 only (SPDX: `GPL-3.0-only`). See `LICENSE`. The license does not cover the source data or the built-in typefaces, which remain under their own terms.
+GNU General Public License v3.0 only (SPDX: `GPL-3.0-only`). See `LICENSE`. The license does not cover the source data, the team photos or the built-in typefaces, which remain under their own terms.
