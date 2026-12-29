@@ -1,6 +1,6 @@
 # Food Insufficiency Trends Dashboard
 
-**Live dashboard:** https://complexity-group.github.io/dashboard-california-food-insecurity/
+**Live dashboard:** https://www.complexitygroup.org/dashboard-california-food-insecurity/
 
 ## Overview
 
@@ -103,7 +103,7 @@ This dashboard serves as a tool for monitoring food insecurity trends and suppor
 
 ## How to cite
 
-> Complexity Group. (2026). *California's Food Insecurity* [Interactive dashboard]. https://complexity-group.github.io/dashboard-california-food-insecurity/
+> Complexity Group. (2026). *California's Food Insecurity* [Interactive dashboard]. https://www.complexitygroup.org/dashboard-california-food-insecurity/
 
 ## Research methods disclosure
 

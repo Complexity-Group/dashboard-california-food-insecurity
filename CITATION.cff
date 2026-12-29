@@ -6,7 +6,7 @@ authors:
   - name: "Complexity Group"
 license: GPL-3.0-only
 date-released: 2026-12-26
-url: "https://complexity-group.github.io/dashboard-california-food-insecurity/"
+url: "https://www.complexitygroup.org/dashboard-california-food-insecurity/"
 repository-code: "https://github.com/Complexity-Group/dashboard-california-food-insecurity"
 references:
   - type: data
