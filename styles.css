@@ -105,4 +105,4 @@ footer dd ul{margin:0 0 14px;padding-left:18px;max-width:76ch}footer dd li{margi
 .tblwrap{position:relative}@media(max-width:520px){#t-place th,#t-place td{padding:9px 4px}#t-place td{font-size:.8rem}}
 caption{text-align:left;font:700 .7rem/1.4 var(--sans);letter-spacing:.09em;text-transform:uppercase;padding-bottom:6px}
 @media(max-width:520px){nav a{padding:0 4px;font-size:.74rem}}
-.team img.logo{padding:20px;background:#f7f5f0;object-fit:contain}footer dd .team{margin:0;padding:0}footer dd .team li{margin:0}.tm>div{text-align:center}.team{justify-content:center}
+footer dd .team{margin:0;padding:0}footer dd .team li{margin:0}.tm>div{text-align:center}.team{justify-content:center}
