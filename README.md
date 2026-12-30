@@ -17,7 +17,7 @@ It describes what has happened. It does not forecast, and nothing in it shows th
 | `source/` | Tables extracted from the original sources, which the scripts turn into the figures |
 | `scripts/` | Downloads the sources, fits the model, and writes the figures |
 | `sometimes_not_enough_graph.html`, `often_not_enough_graph.html`, `stacked_graph.html`, `piechart.html` | The original charts, made for embedding in another site. They use Chart.js 4.4.1 |
-| `team/` | Photos of the development team |
+| `team/` | Images of the development team |
 | `CITATION.cff` | Citation details |
 | `LICENSE` | GNU General Public License v3.0 |
 
@@ -79,6 +79,8 @@ The files that `11_status.py` and `14_status_official.py` write to `out/` also h
 
 **Developer:** [Sedin Basic](https://www.linkedin.com/in/sedinbasic/)
 
+**AI Model:** [Opus 5.6](https://www.anthropic.com/) (Claude, made by Anthropic)
+
 ## How to cite
 
 > Complexity Group. (2026). *California's Food Insecurity* [Interactive dashboard]. https://www.complexitygroup.org/dashboard-california-food-insecurity/
@@ -89,4 +91,4 @@ During the preparation of this page, Complexity Group used Claude (Claude Opus 5
 
 ## License
 
-GNU General Public License v3.0 only (SPDX: `GPL-3.0-only`). See `LICENSE`. The license does not cover the source data, the team photos or the built-in typefaces, which remain under their own terms.
+GNU General Public License v3.0 only (SPDX: `GPL-3.0-only`). See `LICENSE`. The license does not cover the source data, the team photos, the Claude logo (a trademark of Anthropic) or the built-in typefaces, which remain under their own terms.
