@@ -1,11 +1,11 @@
 cff-version: 1.2.0
-message: "If you use this dashboard, please cite it and the US Census Bureau's Household Pulse Survey."
+message: "If you use this dashboard, please cite it and its data sources."
 type: software
 title: "California's Food Insecurity"
 authors:
   - name: "Complexity Group"
 license: GPL-3.0-only
-date-released: 2026-12-26
+date-released: 2026-12-30
 url: "https://www.complexitygroup.org/dashboard-california-food-insecurity/"
 repository-code: "https://github.com/Complexity-Group/dashboard-california-food-insecurity"
 references:

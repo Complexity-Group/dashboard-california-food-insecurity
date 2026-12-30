@@ -1,0 +1,1386 @@
+table,geoid,year,span,value,moe,households,name,level
+B23001,06001,2005,1,8.2403,0.6728,734184.0,"Alameda County, California",county
+B23001,06001,2006,1,7.2025,0.5346,758818.0,"Alameda County, California",county
+B23001,06001,2007,1,6.2473,0.5171,755864.0,"Alameda County, California",county
+B23001,06001,2008,1,6.5323,0.5178,780870.0,"Alameda County, California",county
+B23001,06001,2009,1,10.6356,0.6542,804248.0,"Alameda County, California",county
+B23001,06001,2010,1,12.1435,0.683,796058.0,"Alameda County, California",county
+B23025,06001,2011,1,10.3829,0.6795,807723.0,"Alameda County, California",county
+B23025,06001,2012,1,10.0947,0.5648,831063.0,"Alameda County, California",county
+B23025,06001,2013,1,8.9403,0.5311,841921.0,"Alameda County, California",county
+B23025,06001,2014,1,6.6507,0.3829,859686.0,"Alameda County, California",county
+B23025,06001,2015,1,5.3004,0.3275,883279.0,"Alameda County, California",county
+B23025,06001,2016,1,4.5166,0.3836,888504.0,"Alameda County, California",county
+B23025,06001,2017,1,4.6922,0.3624,913865.0,"Alameda County, California",county
+B23025,06001,2018,1,4.04,0.3326,919808.0,"Alameda County, California",county
+B23025,06001,2019,1,3.8545,0.3563,921454.0,"Alameda County, California",county
+B23025,06001,2021,1,6.6473,0.4261,898256.0,"Alameda County, California",county
+B23025,06001,2022,1,4.0932,0.3649,892254.0,"Alameda County, California",county
+B23025,06001,2023,1,5.2701,0.4919,897874.0,"Alameda County, California",county
+B23025,06001,2024,1,4.9175,0.452,921327.0,"Alameda County, California",county
+B23025,06001,2025,1,5.3851,0.5312,887118.0,"Alameda County, California",county
+B23001,06001,2009,5,7.7059,0.2415,769823.0,"Alameda County, California",county
+B23025,06001,2014,5,9.5869,0.2094,829289.0,"Alameda County, California",county
+B23025,06001,2019,5,4.6147,0.1425,904174.0,"Alameda County, California",county
+B23025,06001,2024,5,5.3758,0.1995,908995.0,"Alameda County, California",county
+B23001,06003,2009,5,15.2488,23.3203,623.0,"Alpine County, California",county
+B23025,06003,2014,5,5.959,4.2628,537.0,"Alpine County, California",county
+B23025,06003,2019,5,12.5,10.7525,392.0,"Alpine County, California",county
+B23025,06003,2024,5,4.4205,3.4455,837.0,"Alpine County, California",county
+B23001,06005,2009,5,10.3694,2.1854,16163.0,"Amador County, California",county
+B23025,06005,2014,5,15.8844,2.3982,14744.0,"Amador County, California",county
+B23025,06005,2019,5,6.8825,1.5848,14675.0,"Amador County, California",county
+B23025,06005,2024,5,5.4007,1.3613,17257.0,"Amador County, California",county
+B23001,06007,2005,1,9.1239,1.8097,100308.0,"Butte County, California",county
+B23001,06007,2006,1,9.0491,1.8316,103833.0,"Butte County, California",county
+B23001,06007,2007,1,11.0228,1.9269,104592.0,"Butte County, California",county
+B23001,06007,2008,1,11.8636,1.9889,105651.0,"Butte County, California",county
+B23001,06007,2009,1,14.785,2.4641,105066.0,"Butte County, California",county
+B23001,06007,2010,1,14.7641,2.0322,103291.0,"Butte County, California",county
+B23025,06007,2011,1,15.8686,2.2493,100261.0,"Butte County, California",county
+B23025,06007,2012,1,15.0364,1.7545,101414.0,"Butte County, California",county
+B23025,06007,2013,1,9.2533,1.7137,100667.0,"Butte County, California",county
+B23025,06007,2014,1,9.6327,1.7528,101540.0,"Butte County, California",county
+B23025,06007,2015,1,10.5182,1.5662,103487.0,"Butte County, California",county
+B23025,06007,2016,1,8.6269,1.5386,101798.0,"Butte County, California",county
+B23025,06007,2017,1,7.1932,1.5819,106128.0,"Butte County, California",county
+B23025,06007,2018,1,7.2806,1.2622,109346.0,"Butte County, California",county
+B23025,06007,2019,1,6.8305,1.283,102686.0,"Butte County, California",county
+B23025,06007,2021,1,8.6942,1.898,101850.0,"Butte County, California",county
+B23025,06007,2022,1,5.708,1.3241,100613.0,"Butte County, California",county
+B23025,06007,2023,1,6.9085,1.8028,101483.0,"Butte County, California",county
+B23025,06007,2024,1,7.6013,1.8182,101653.0,"Butte County, California",county
+B23025,06007,2025,1,7.3336,1.9415,99705.0,"Butte County, California",county
+B23001,06007,2009,5,10.5945,0.815,102440.0,"Butte County, California",county
+B23025,06007,2014,5,13.1136,0.8221,101597.0,"Butte County, California",county
+B23025,06007,2019,5,8.0932,0.7071,104557.0,"Butte County, California",county
+B23025,06007,2024,5,7.4596,0.7042,100743.0,"Butte County, California",county
+B23001,06009,2009,5,8.2296,1.8683,21447.0,"Calaveras County, California",county
+B23025,06009,2014,5,11.2921,1.8661,19403.0,"Calaveras County, California",county
+B23025,06009,2019,5,6.3815,1.5315,18397.0,"Calaveras County, California",county
+B23025,06009,2024,5,4.5155,0.9814,19422.0,"Calaveras County, California",county
+B23001,06011,2009,5,12.8892,3.096,9667.0,"Colusa County, California",county
+B23025,06011,2014,5,12.3974,2.1125,9994.0,"Colusa County, California",county
+B23025,06011,2019,5,4.2954,1.0869,10127.0,"Colusa County, California",county
+B23025,06011,2024,5,9.7764,2.3646,10556.0,"Colusa County, California",county
+B23001,06013,2005,1,6.474,0.6658,505021.0,"Contra Costa County, California",county
+B23001,06013,2006,1,5.6327,0.5937,528206.0,"Contra Costa County, California",county
+B23001,06013,2007,1,5.957,0.615,520897.0,"Contra Costa County, California",county
+B23001,06013,2008,1,6.9995,0.6639,538597.0,"Contra Costa County, California",county
+B23001,06013,2009,1,10.4525,0.7822,541803.0,"Contra Costa County, California",county
+B23001,06013,2010,1,11.9853,0.8396,545776.0,"Contra Costa County, California",county
+B23025,06013,2011,1,11.6923,0.9477,545511.0,"Contra Costa County, California",county
+B23025,06013,2012,1,9.0058,0.6308,547833.0,"Contra Costa County, California",county
+B23025,06013,2013,1,8.7421,0.6373,559279.0,"Contra Costa County, California",county
+B23025,06013,2014,1,7.8838,0.6687,564256.0,"Contra Costa County, California",county
+B23025,06013,2015,1,6.3978,0.5879,572795.0,"Contra Costa County, California",county
+B23025,06013,2016,1,5.9195,0.5166,584190.0,"Contra Costa County, California",county
+B23025,06013,2017,1,5.1904,0.5053,589336.0,"Contra Costa County, California",county
+B23025,06013,2018,1,4.6461,0.5346,605900.0,"Contra Costa County, California",county
+B23025,06013,2019,1,4.0411,0.5519,601076.0,"Contra Costa County, California",county
+B23025,06013,2021,1,7.6675,0.8103,607564.0,"Contra Costa County, California",county
+B23025,06013,2022,1,5.0734,0.5946,604766.0,"Contra Costa County, California",county
+B23025,06013,2023,1,5.5848,0.5518,612821.0,"Contra Costa County, California",county
+B23025,06013,2024,1,7.6234,0.8072,607801.0,"Contra Costa County, California",county
+B23025,06013,2025,1,6.1098,0.7788,611199.0,"Contra Costa County, California",county
+B23001,06013,2009,5,7.1629,0.2949,517920.0,"Contra Costa County, California",county
+B23025,06013,2014,5,9.7989,0.3208,554299.0,"Contra Costa County, California",county
+B23025,06013,2019,5,5.3139,0.2353,590758.0,"Contra Costa County, California",county
+B23025,06013,2024,5,6.4896,0.3305,608620.0,"Contra Costa County, California",county
+B23001,06015,2009,5,7.6998,2.3064,11221.0,"Del Norte County, California",county
+B23025,06015,2014,5,12.5681,2.1303,9914.0,"Del Norte County, California",county
+B23025,06015,2019,5,7.6899,2.0167,9766.0,"Del Norte County, California",county
+B23025,06015,2024,5,6.3996,1.401,10860.0,"Del Norte County, California",county
+B23001,06017,2005,1,6.3441,1.4433,94151.0,"El Dorado County, California",county
+B23001,06017,2006,1,5.8348,1.5214,98066.0,"El Dorado County, California",county
+B23001,06017,2007,1,6.0273,1.6851,95781.0,"El Dorado County, California",county
+B23001,06017,2008,1,8.1441,1.9304,98120.0,"El Dorado County, California",county
+B23001,06017,2009,1,10.0534,1.8622,96236.0,"El Dorado County, California",county
+B23001,06017,2010,1,11.9684,2.1048,89302.0,"El Dorado County, California",county
+B23025,06017,2011,1,15.0019,2.344,91662.0,"El Dorado County, California",county
+B23025,06017,2012,1,11.6825,1.9839,93088.0,"El Dorado County, California",county
+B23025,06017,2013,1,13.9172,2.3847,87992.0,"El Dorado County, California",county
+B23025,06017,2014,1,8.0828,1.5029,86962.0,"El Dorado County, California",county
+B23025,06017,2015,1,8.7168,1.7814,87578.0,"El Dorado County, California",county
+B23025,06017,2016,1,6.4609,1.4461,86288.0,"El Dorado County, California",county
+B23025,06017,2017,1,3.8503,1.2046,86202.0,"El Dorado County, California",county
+B23025,06017,2018,1,4.3902,1.0802,92775.0,"El Dorado County, California",county
+B23025,06017,2019,1,4.6252,1.5875,95088.0,"El Dorado County, California",county
+B23025,06017,2021,1,6.2461,1.2991,95451.0,"El Dorado County, California",county
+B23025,06017,2022,1,2.9856,0.9799,92242.0,"El Dorado County, California",county
+B23025,06017,2023,1,5.085,1.6217,94710.0,"El Dorado County, California",county
+B23025,06017,2024,1,2.7952,0.9824,94375.0,"El Dorado County, California",county
+B23025,06017,2025,1,3.4609,1.1432,93762.0,"El Dorado County, California",county
+B23001,06017,2009,5,6.9971,0.677,92681.0,"El Dorado County, California",county
+B23025,06017,2014,5,11.3273,0.7982,90180.0,"El Dorado County, California",county
+B23025,06017,2019,5,5.4622,0.6688,90018.0,"El Dorado County, California",county
+B23025,06017,2024,5,4.4927,0.5196,92751.0,"El Dorado County, California",county
+B23001,06019,2005,1,8.5998,0.8423,389290.0,"Fresno County, California",county
+B23001,06019,2006,1,9.6899,0.8491,406053.0,"Fresno County, California",county
+B23001,06019,2007,1,8.9407,0.8092,416734.0,"Fresno County, California",county
+B23001,06019,2008,1,9.7401,0.909,422522.0,"Fresno County, California",county
+B23001,06019,2009,1,13.0458,1.0355,415328.0,"Fresno County, California",county
+B23001,06019,2010,1,15.1787,1.0521,429009.0,"Fresno County, California",county
+B23025,06019,2011,1,16.1377,1.2007,429145.0,"Fresno County, California",county
+B23025,06019,2012,1,15.7083,0.8972,426411.0,"Fresno County, California",county
+B23025,06019,2013,1,12.8335,1.0184,426315.0,"Fresno County, California",county
+B23025,06019,2014,1,11.6153,0.8901,429940.0,"Fresno County, California",county
+B23025,06019,2015,1,9.9342,0.8562,441021.0,"Fresno County, California",county
+B23025,06019,2016,1,9.5256,0.8608,433716.0,"Fresno County, California",county
+B23025,06019,2017,1,8.1978,0.8454,448278.0,"Fresno County, California",county
+B23025,06019,2018,1,8.0971,0.7005,451036.0,"Fresno County, California",county
+B23025,06019,2019,1,8.2735,0.725,447442.0,"Fresno County, California",county
+B23025,06019,2021,1,9.1059,0.7924,461984.0,"Fresno County, California",county
+B23025,06019,2022,1,7.1092,0.7454,481614.0,"Fresno County, California",county
+B23025,06019,2023,1,7.3472,0.8236,473081.0,"Fresno County, California",county
+B23025,06019,2024,1,8.6749,0.6517,489620.0,"Fresno County, California",county
+B23025,06019,2025,1,8.1896,0.8673,490269.0,"Fresno County, California",county
+B23001,06019,2009,5,9.9884,0.3859,404159.0,"Fresno County, California",county
+B23025,06019,2014,5,14.3237,0.5148,428814.0,"Fresno County, California",county
+B23025,06019,2019,5,8.709,0.399,446387.0,"Fresno County, California",county
+B23025,06019,2024,5,8.6933,0.4014,472838.0,"Fresno County, California",county
+B23001,06021,2009,5,7.0754,2.0016,12494.0,"Glenn County, California",county
+B23025,06021,2014,5,13.4784,2.0889,12175.0,"Glenn County, California",county
+B23025,06021,2019,5,5.3299,1.5428,11914.0,"Glenn County, California",county
+B23025,06021,2024,5,8.0158,1.7728,13386.0,"Glenn County, California",county
+B23001,06023,2005,1,7.3064,1.9365,62534.0,"Humboldt County, California",county
+B23001,06023,2006,1,7.2117,1.7793,66586.0,"Humboldt County, California",county
+B23001,06023,2007,1,6.7722,2.0028,60911.0,"Humboldt County, California",county
+B23001,06023,2008,1,8.4897,2.1512,64926.0,"Humboldt County, California",county
+B23001,06023,2009,1,8.9403,2.0185,63879.0,"Humboldt County, California",county
+B23001,06023,2010,1,11.4671,2.3864,69329.0,"Humboldt County, California",county
+B23025,06023,2011,1,12.5407,2.5663,64558.0,"Humboldt County, California",county
+B23025,06023,2012,1,9.9442,2.0103,65365.0,"Humboldt County, California",county
+B23025,06023,2013,1,13.1015,3.6162,65191.0,"Humboldt County, California",county
+B23025,06023,2014,1,9.9655,2.4564,65416.0,"Humboldt County, California",county
+B23025,06023,2015,1,7.1676,1.7872,63773.0,"Humboldt County, California",county
+B23025,06023,2016,1,8.7347,2.368,67787.0,"Humboldt County, California",county
+B23025,06023,2017,1,6.2976,1.7398,65041.0,"Humboldt County, California",county
+B23025,06023,2018,1,9.4262,1.9131,70898.0,"Humboldt County, California",county
+B23025,06023,2019,1,6.5849,2.0639,68171.0,"Humboldt County, California",county
+B23025,06023,2021,1,8.3105,2.4441,63811.0,"Humboldt County, California",county
+B23025,06023,2022,1,8.3146,2.0777,67279.0,"Humboldt County, California",county
+B23025,06023,2023,1,6.6562,2.0627,64196.0,"Humboldt County, California",county
+B23025,06023,2024,1,7.3567,2.1214,62542.0,"Humboldt County, California",county
+B23025,06023,2025,1,9.2797,2.47,65142.0,"Humboldt County, California",county
+B23001,06023,2009,5,7.8622,0.8252,63901.0,"Humboldt County, California",county
+B23025,06023,2014,5,11.3218,1.0138,66350.0,"Humboldt County, California",county
+B23025,06023,2019,5,7.8073,0.9703,67283.0,"Humboldt County, California",county
+B23025,06023,2024,5,9.0184,1.1385,63659.0,"Humboldt County, California",county
+B23001,06025,2005,1,10.1047,2.1188,57864.0,"Imperial County, California",county
+B23001,06025,2006,1,8.2586,1.9712,61960.0,"Imperial County, California",county
+B23001,06025,2007,1,9.5525,2.2404,59618.0,"Imperial County, California",county
+B23001,06025,2008,1,14.2284,2.765,67991.0,"Imperial County, California",county
+B23001,06025,2009,1,18.4897,2.783,70504.0,"Imperial County, California",county
+B23001,06025,2010,1,20.4542,2.9414,71120.0,"Imperial County, California",county
+B23025,06025,2011,1,16.5015,2.505,70630.0,"Imperial County, California",county
+B23025,06025,2012,1,19.5416,3.1928,69897.0,"Imperial County, California",county
+B23025,06025,2013,1,15.5128,3.3201,70935.0,"Imperial County, California",county
+B23025,06025,2014,1,18.3606,3.9342,70428.0,"Imperial County, California",county
+B23025,06025,2015,1,16.543,3.3613,71843.0,"Imperial County, California",county
+B23025,06025,2016,1,13.6897,2.6996,70798.0,"Imperial County, California",county
+B23025,06025,2017,1,13.5357,2.7123,69276.0,"Imperial County, California",county
+B23025,06025,2018,1,12.8136,3.5206,70917.0,"Imperial County, California",county
+B23025,06025,2019,1,11.2699,3.1289,68297.0,"Imperial County, California",county
+B23025,06025,2021,1,14.6428,3.2167,69331.0,"Imperial County, California",county
+B23025,06025,2022,1,11.7297,2.2055,72551.0,"Imperial County, California",county
+B23025,06025,2023,1,9.33,2.7957,71533.0,"Imperial County, California",county
+B23025,06025,2024,1,11.5177,2.1774,74468.0,"Imperial County, California",county
+B23025,06025,2025,1,8.4541,2.1969,75230.0,"Imperial County, California",county
+B23001,06025,2009,5,12.4736,1.0495,62011.0,"Imperial County, California",county
+B23025,06025,2014,5,18.08,1.2784,70603.0,"Imperial County, California",county
+B23025,06025,2019,5,14.1775,1.261,69998.0,"Imperial County, California",county
+B23025,06025,2024,5,12.5225,1.415,71192.0,"Imperial County, California",county
+B23001,06027,2009,5,6.2424,2.2523,9099.0,"Inyo County, California",county
+B23025,06027,2014,5,7.8793,1.4255,9049.0,"Inyo County, California",county
+B23025,06027,2019,5,4.1313,1.1217,8593.0,"Inyo County, California",county
+B23025,06027,2024,5,2.4808,0.6942,8707.0,"Inyo County, California",county
+B23001,06029,2005,1,9.3198,1.0978,324182.0,"Kern County, California",county
+B23001,06029,2006,1,9.2482,0.9309,349494.0,"Kern County, California",county
+B23001,06029,2007,1,10.0095,0.9375,343445.0,"Kern County, California",county
+B23001,06029,2008,1,9.2009,0.9118,344869.0,"Kern County, California",county
+B23001,06029,2009,1,13.1434,1.0738,343093.0,"Kern County, California",county
+B23001,06029,2010,1,14.5556,1.0384,363703.0,"Kern County, California",county
+B23025,06029,2011,1,15.0476,1.2141,372897.0,"Kern County, California",county
+B23025,06029,2012,1,14.0211,1.1208,372267.0,"Kern County, California",county
+B23025,06029,2013,1,12.2567,1.0366,368493.0,"Kern County, California",county
+B23025,06029,2014,1,11.02,0.9528,368858.0,"Kern County, California",county
+B23025,06029,2015,1,11.0278,1.15,387341.0,"Kern County, California",county
+B23025,06029,2016,1,11.4358,1.0825,381538.0,"Kern County, California",county
+B23025,06029,2017,1,9.3957,1.1159,377247.0,"Kern County, California",county
+B23025,06029,2018,1,8.9421,0.8317,382716.0,"Kern County, California",county
+B23025,06029,2019,1,8.0024,0.9523,383683.0,"Kern County, California",county
+B23025,06029,2021,1,9.9568,0.9217,394273.0,"Kern County, California",county
+B23025,06029,2022,1,7.0481,0.7699,402919.0,"Kern County, California",county
+B23025,06029,2023,1,8.403,0.7668,414744.0,"Kern County, California",county
+B23025,06029,2024,1,8.6519,0.7783,410660.0,"Kern County, California",county
+B23025,06029,2025,1,8.9761,1.2485,422387.0,"Kern County, California",county
+B23001,06029,2009,5,10.2325,0.4257,331298.0,"Kern County, California",county
+B23025,06029,2014,5,13.2449,0.44,370262.0,"Kern County, California",county
+B23025,06029,2019,5,9.8342,0.479,380904.0,"Kern County, California",county
+B23025,06029,2024,5,8.627,0.3953,400303.0,"Kern County, California",county
+B23001,06031,2005,1,16.5172,3.5172,51171.0,"Kings County, California",county
+B23001,06031,2006,1,11.0826,2.4941,59661.0,"Kings County, California",county
+B23001,06031,2007,1,12.6886,3.2339,56878.0,"Kings County, California",county
+B23001,06031,2008,1,10.9552,2.5628,58739.0,"Kings County, California",county
+B23001,06031,2009,1,14.0717,2.8702,60938.0,"Kings County, California",county
+B23001,06031,2010,1,12.3162,2.5494,59848.0,"Kings County, California",county
+B23025,06031,2011,1,16.3419,2.7952,60550.0,"Kings County, California",county
+B23025,06031,2012,1,16.4735,2.6638,60837.0,"Kings County, California",county
+B23025,06031,2013,1,13.1288,2.702,60493.0,"Kings County, California",county
+B23025,06031,2014,1,9.864,2.3528,54775.0,"Kings County, California",county
+B23025,06031,2015,1,8.8079,2.054,57925.0,"Kings County, California",county
+B23025,06031,2016,1,6.752,1.5301,60886.0,"Kings County, California",county
+B23025,06031,2017,1,6.7075,1.7755,60857.0,"Kings County, California",county
+B23025,06031,2018,1,8.7562,2.4193,57696.0,"Kings County, California",county
+B23025,06031,2019,1,7.0794,2.3072,57844.0,"Kings County, California",county
+B23025,06031,2021,1,12.2667,3.0995,57538.0,"Kings County, California",county
+B23025,06031,2022,1,8.4017,2.4574,57084.0,"Kings County, California",county
+B23025,06031,2023,1,9.6635,3.6111,59368.0,"Kings County, California",county
+B23025,06031,2024,1,12.809,2.6997,64767.0,"Kings County, California",county
+B23025,06031,2025,1,8.1742,2.3657,60764.0,"Kings County, California",county
+B23001,06031,2009,5,12.8654,1.3197,58568.0,"Kings County, California",county
+B23025,06031,2014,5,14.1907,1.0986,59377.0,"Kings County, California",county
+B23025,06031,2019,5,7.6328,0.8362,58904.0,"Kings County, California",county
+B23025,06031,2024,5,10.8032,1.352,60047.0,"Kings County, California",county
+B23025,06033,2011,1,16.9773,3.6515,30800.0,"Lake County, California",county
+B23025,06033,2012,1,18.5758,3.6735,29237.0,"Lake County, California",county
+B23025,06033,2013,1,14.0707,3.8465,24313.0,"Lake County, California",county
+B23025,06033,2014,1,13.9683,3.8546,25157.0,"Lake County, California",county
+B23025,06033,2015,1,9.4049,2.9671,27103.0,"Lake County, California",county
+B23025,06033,2016,1,10.7566,3.5293,24069.0,"Lake County, California",county
+B23025,06033,2017,1,7.1542,2.8968,27019.0,"Lake County, California",county
+B23025,06033,2018,1,5.5556,2.5646,27414.0,"Lake County, California",county
+B23025,06033,2019,1,11.7861,4.4544,27456.0,"Lake County, California",county
+B23025,06033,2021,1,11.7796,3.9722,28405.0,"Lake County, California",county
+B23025,06033,2022,1,10.7749,4.4217,26534.0,"Lake County, California",county
+B23025,06033,2023,1,6.0455,3.0119,28203.0,"Lake County, California",county
+B23025,06033,2024,1,11.8626,3.9995,28358.0,"Lake County, California",county
+B23025,06033,2025,1,10.0694,4.8896,27072.0,"Lake County, California",county
+B23001,06033,2009,5,8.9569,1.6554,28146.0,"Lake County, California",county
+B23025,06033,2014,5,16.6492,1.6481,26740.0,"Lake County, California",county
+B23025,06033,2019,5,8.7379,1.653,26631.0,"Lake County, California",county
+B23025,06033,2024,5,11.0584,1.8923,28259.0,"Lake County, California",county
+B23001,06035,2009,5,7.33,2.4815,11719.0,"Lassen County, California",county
+B23025,06035,2014,5,13.4143,3.0919,10869.0,"Lassen County, California",county
+B23025,06035,2019,5,6.4936,1.5845,9209.0,"Lassen County, California",county
+B23025,06035,2024,5,8.3198,2.1942,10481.0,"Lassen County, California",county
+B23001,06037,2005,1,7.4183,0.2625,4735954.0,"Los Angeles County, California",county
+B23001,06037,2006,1,6.4911,0.1936,4884020.0,"Los Angeles County, California",county
+B23001,06037,2007,1,6.272,0.1969,4872015.0,"Los Angeles County, California",county
+B23001,06037,2008,1,6.8992,0.2069,4994626.0,"Los Angeles County, California",county
+B23001,06037,2009,1,10.8452,0.2436,5043349.0,"Los Angeles County, California",county
+B23001,06037,2010,1,12.4318,0.2694,5014682.0,"Los Angeles County, California",county
+B23025,06037,2011,1,12.1701,0.247,5032729.0,"Los Angeles County, California",county
+B23025,06037,2012,1,11.5637,0.274,5095987.0,"Los Angeles County, California",county
+B23025,06037,2013,1,10.2437,0.2218,5141362.0,"Los Angeles County, California",county
+B23025,06037,2014,1,8.7722,0.2182,5200694.0,"Los Angeles County, California",county
+B23025,06037,2015,1,7.1738,0.153,5204739.0,"Los Angeles County, California",county
+B23025,06037,2016,1,6.6014,0.1727,5232375.0,"Los Angeles County, California",county
+B23025,06037,2017,1,5.9501,0.1709,5289486.0,"Los Angeles County, California",county
+B23025,06037,2018,1,5.6103,0.1667,5298639.0,"Los Angeles County, California",county
+B23025,06037,2019,1,5.0487,0.1765,5305685.0,"Los Angeles County, California",county
+B23025,06037,2021,1,9.2709,0.2016,5142826.0,"Los Angeles County, California",county
+B23025,06037,2022,1,5.8182,0.2132,5187622.0,"Los Angeles County, California",county
+B23025,06037,2023,1,5.8994,0.1718,5181264.0,"Los Angeles County, California",county
+B23025,06037,2024,1,6.1293,0.185,5283403.0,"Los Angeles County, California",county
+B23025,06037,2025,1,6.2043,0.2286,5225488.0,"Los Angeles County, California",county
+B23001,06037,2009,5,7.7212,0.0978,4900779.0,"Los Angeles County, California",county
+B23025,06037,2014,5,11.0431,0.0962,5113315.0,"Los Angeles County, California",county
+B23025,06037,2019,5,6.0853,0.0798,5249298.0,"Los Angeles County, California",county
+B23025,06037,2024,5,7.2707,0.1103,5200656.0,"Los Angeles County, California",county
+B23001,06039,2005,1,10.5203,2.5422,61101.0,"Madera County, California",county
+B23001,06039,2006,1,11.7863,2.7406,57533.0,"Madera County, California",county
+B23001,06039,2007,1,8.9996,2.0589,63414.0,"Madera County, California",county
+B23001,06039,2008,1,10.3338,2.6685,60152.0,"Madera County, California",county
+B23001,06039,2009,1,14.6533,2.8326,62341.0,"Madera County, California",county
+B23001,06039,2010,1,13.3319,2.6885,62609.0,"Madera County, California",county
+B23025,06039,2011,1,7.1084,2.0583,54893.0,"Madera County, California",county
+B23025,06039,2012,1,9.8395,2.4966,58763.0,"Madera County, California",county
+B23025,06039,2013,1,8.6479,2.489,56823.0,"Madera County, California",county
+B23025,06039,2014,1,7.2576,2.0669,60364.0,"Madera County, California",county
+B23025,06039,2015,1,6.34,1.7908,62224.0,"Madera County, California",county
+B23025,06039,2016,1,11.0238,2.6123,63490.0,"Madera County, California",county
+B23025,06039,2017,1,8.6404,2.3806,64638.0,"Madera County, California",county
+B23025,06039,2018,1,11.4948,2.616,66874.0,"Madera County, California",county
+B23025,06039,2019,1,8.3721,2.03,65742.0,"Madera County, California",county
+B23025,06039,2021,1,13.8519,3.7405,66258.0,"Madera County, California",county
+B23025,06039,2022,1,9.4742,2.4563,68090.0,"Madera County, California",county
+B23025,06039,2023,1,7.7462,2.6575,68743.0,"Madera County, California",county
+B23025,06039,2024,1,7.716,2.0175,73354.0,"Madera County, California",county
+B23025,06039,2025,1,10.9119,3.0082,77713.0,"Madera County, California",county
+B23001,06039,2009,5,10.8155,1.1071,58416.0,"Madera County, California",county
+B23025,06039,2014,5,9.5223,0.9455,58074.0,"Madera County, California",county
+B23025,06039,2019,5,8.7023,1.0407,63822.0,"Madera County, California",county
+B23025,06039,2024,5,10.1185,1.2089,69012.0,"Madera County, California",county
+B23001,06041,2005,1,5.1054,1.1171,125651.0,"Marin County, California",county
+B23001,06041,2006,1,4.502,1.0509,135518.0,"Marin County, California",county
+B23001,06041,2007,1,3.6269,0.896,133421.0,"Marin County, California",county
+B23001,06041,2008,1,4.1283,1.0964,137926.0,"Marin County, California",county
+B23001,06041,2009,1,6.4001,1.2399,132467.0,"Marin County, California",county
+B23001,06041,2010,1,9.7489,1.5635,132394.0,"Marin County, California",county
+B23025,06041,2011,1,8.3661,1.7865,134161.0,"Marin County, California",county
+B23025,06041,2012,1,7.0397,1.0539,137733.0,"Marin County, California",county
+B23025,06041,2013,1,6.5116,1.0303,136371.0,"Marin County, California",county
+B23025,06041,2014,1,3.9269,0.9006,140443.0,"Marin County, California",county
+B23025,06041,2015,1,3.4945,0.8911,134812.0,"Marin County, California",county
+B23025,06041,2016,1,4.2338,1.0219,136947.0,"Marin County, California",county
+B23025,06041,2017,1,4.2794,0.8578,133571.0,"Marin County, California",county
+B23025,06041,2018,1,2.4818,0.7967,138083.0,"Marin County, California",county
+B23025,06041,2019,1,4.0623,0.8948,136401.0,"Marin County, California",county
+B23025,06041,2021,1,7.4899,1.5734,135662.0,"Marin County, California",county
+B23025,06041,2022,1,6.6678,1.3433,133748.0,"Marin County, California",county
+B23025,06041,2023,1,4.7375,1.2066,129056.0,"Marin County, California",county
+B23025,06041,2024,1,4.2882,1.0919,132805.0,"Marin County, California",county
+B23025,06041,2025,1,5.6689,1.5397,131843.0,"Marin County, California",county
+B23001,06041,2009,5,4.5321,0.4209,131550.0,"Marin County, California",county
+B23025,06041,2014,5,7.1638,0.5485,136185.0,"Marin County, California",county
+B23025,06041,2019,5,3.711,0.4631,135786.0,"Marin County, California",county
+B23025,06041,2024,5,6.0939,0.6365,133674.0,"Marin County, California",county
+B23001,06043,2009,5,10.2635,3.5454,9032.0,"Mariposa County, California",county
+B23025,06043,2014,5,13.1843,3.4282,8586.0,"Mariposa County, California",county
+B23025,06043,2019,5,8.2638,1.9401,7672.0,"Mariposa County, California",county
+B23025,06043,2024,5,5.965,1.9693,8114.0,"Mariposa County, California",county
+B23001,06045,2005,1,7.7125,2.6702,42269.0,"Mendocino County, California",county
+B23001,06045,2006,1,6.0576,2.6363,40792.0,"Mendocino County, California",county
+B23001,06045,2007,1,9.0117,3.0453,42833.0,"Mendocino County, California",county
+B23001,06045,2008,1,7.5872,2.5706,42743.0,"Mendocino County, California",county
+B23001,06045,2009,1,10.384,2.7129,41795.0,"Mendocino County, California",county
+B23001,06045,2010,1,13.6765,3.4305,41531.0,"Mendocino County, California",county
+B23025,06045,2011,1,16.169,3.6927,44981.0,"Mendocino County, California",county
+B23025,06045,2012,1,11.3985,2.3872,41453.0,"Mendocino County, California",county
+B23025,06045,2013,1,11.3038,2.6301,40314.0,"Mendocino County, California",county
+B23025,06045,2014,1,10.5968,2.8645,41201.0,"Mendocino County, California",county
+B23025,06045,2015,1,12.1373,2.5189,41179.0,"Mendocino County, California",county
+B23025,06045,2016,1,10.3469,2.8765,41510.0,"Mendocino County, California",county
+B23025,06045,2017,1,6.2768,2.1623,43159.0,"Mendocino County, California",county
+B23025,06045,2018,1,5.762,1.8383,41461.0,"Mendocino County, California",county
+B23025,06045,2019,1,5.1749,1.944,38957.0,"Mendocino County, California",county
+B23025,06045,2021,1,9.1611,2.8432,41600.0,"Mendocino County, California",county
+B23025,06045,2022,1,6.4849,2.1454,42113.0,"Mendocino County, California",county
+B23025,06045,2023,1,9.2287,2.8314,41956.0,"Mendocino County, California",county
+B23025,06045,2024,1,5.7736,2.6646,40668.0,"Mendocino County, California",county
+B23025,06045,2025,1,9.3353,3.7078,42398.0,"Mendocino County, California",county
+B23001,06045,2009,5,7.9874,1.0843,41503.0,"Mendocino County, California",county
+B23025,06045,2014,5,12.3203,1.2217,42150.0,"Mendocino County, California",county
+B23025,06045,2019,5,8.6549,1.2039,41260.0,"Mendocino County, California",county
+B23025,06045,2024,5,9.0201,1.5182,41496.0,"Mendocino County, California",county
+B23001,06047,2005,1,13.0549,2.0653,105884.0,"Merced County, California",county
+B23001,06047,2006,1,10.9037,1.9153,108670.0,"Merced County, California",county
+B23001,06047,2007,1,12.2824,2.0903,109295.0,"Merced County, California",county
+B23001,06047,2008,1,11.1484,1.8957,109433.0,"Merced County, California",county
+B23001,06047,2009,1,16.5145,2.0805,104805.0,"Merced County, California",county
+B23001,06047,2010,1,18.1608,2.3093,114918.0,"Merced County, California",county
+B23025,06047,2011,1,17.6049,2.3656,113474.0,"Merced County, California",county
+B23025,06047,2012,1,17.2308,2.0612,116054.0,"Merced County, California",county
+B23025,06047,2013,1,19.8642,2.4721,113264.0,"Merced County, California",county
+B23025,06047,2014,1,14.3168,2.1034,117994.0,"Merced County, California",county
+B23025,06047,2015,1,11.9814,2.1083,111823.0,"Merced County, California",county
+B23025,06047,2016,1,14.4217,2.1824,116831.0,"Merced County, California",county
+B23025,06047,2017,1,12.152,2.3921,118022.0,"Merced County, California",county
+B23025,06047,2018,1,10.3062,1.4729,124576.0,"Merced County, California",county
+B23025,06047,2019,1,9.7426,1.6374,124885.0,"Merced County, California",county
+B23025,06047,2021,1,14.7542,2.5669,122480.0,"Merced County, California",county
+B23025,06047,2022,1,10.0112,1.4856,131273.0,"Merced County, California",county
+B23025,06047,2023,1,9.1702,1.4498,132963.0,"Merced County, California",county
+B23025,06047,2024,1,8.561,1.5405,136759.0,"Merced County, California",county
+B23025,06047,2025,1,12.5939,2.17,140425.0,"Merced County, California",county
+B23001,06047,2009,5,12.6079,0.8363,105053.0,"Merced County, California",county
+B23025,06047,2014,5,17.522,0.8743,115175.0,"Merced County, California",county
+B23025,06047,2019,5,11.8679,1.0282,119120.0,"Merced County, California",county
+B23025,06047,2024,5,10.557,0.6659,128465.0,"Merced County, California",county
+B23001,06049,2009,5,7.1351,4.5329,3686.0,"Modoc County, California",county
+B23025,06049,2014,5,12.338,4.2632,4012.0,"Modoc County, California",county
+B23025,06049,2019,5,8.5935,4.3146,3235.0,"Modoc County, California",county
+B23025,06049,2024,5,7.601,3.3792,3368.0,"Modoc County, California",county
+B23001,06051,2009,5,6.0827,3.4216,8220.0,"Mono County, California",county
+B23025,06051,2014,5,11.8819,4.4528,8534.0,"Mono County, California",county
+B23025,06051,2019,5,3.3763,2.0773,8619.0,"Mono County, California",county
+B23025,06051,2024,5,3.0665,2.6766,7794.0,"Mono County, California",county
+B23001,06053,2005,1,9.1222,1.4902,189537.0,"Monterey County, California",county
+B23001,06053,2006,1,10.4341,1.3467,192982.0,"Monterey County, California",county
+B23001,06053,2007,1,7.7751,1.1805,197939.0,"Monterey County, California",county
+B23001,06053,2008,1,9.6156,1.208,198333.0,"Monterey County, California",county
+B23001,06053,2009,1,12.9218,1.3792,197751.0,"Monterey County, California",county
+B23001,06053,2010,1,11.3871,1.2749,198479.0,"Monterey County, California",county
+B23025,06053,2011,1,12.733,1.4917,191424.0,"Monterey County, California",county
+B23025,06053,2012,1,9.2154,1.1617,199947.0,"Monterey County, California",county
+B23025,06053,2013,1,8.334,1.0887,188264.0,"Monterey County, California",county
+B23025,06053,2014,1,6.4297,0.888,187335.0,"Monterey County, California",county
+B23025,06053,2015,1,5.6955,0.9691,193152.0,"Monterey County, California",county
+B23025,06053,2016,1,4.5648,0.7773,198386.0,"Monterey County, California",county
+B23025,06053,2017,1,5.0814,0.8152,201321.0,"Monterey County, California",county
+B23025,06053,2018,1,4.4305,0.9332,199548.0,"Monterey County, California",county
+B23025,06053,2019,1,3.8978,0.8672,199469.0,"Monterey County, California",county
+B23025,06053,2021,1,6.7503,0.8942,195651.0,"Monterey County, California",county
+B23025,06053,2022,1,4.7309,0.8457,188779.0,"Monterey County, California",county
+B23025,06053,2023,1,3.6145,0.5799,193832.0,"Monterey County, California",county
+B23025,06053,2024,1,4.0774,0.7611,203216.0,"Monterey County, California",county
+B23025,06053,2025,1,4.1927,0.9506,197461.0,"Monterey County, California",county
+B23001,06053,2009,5,9.5945,0.5308,195852.0,"Monterey County, California",county
+B23025,06053,2014,5,9.6357,0.5351,194164.0,"Monterey County, California",county
+B23025,06053,2019,5,4.9118,0.4452,197404.0,"Monterey County, California",county
+B23025,06053,2024,5,5.1993,0.4102,197008.0,"Monterey County, California",county
+B23001,06055,2005,1,6.8357,2.1706,69678.0,"Napa County, California",county
+B23001,06055,2006,1,5.5308,1.7372,68327.0,"Napa County, California",county
+B23001,06055,2007,1,5.1554,1.6084,69228.0,"Napa County, California",county
+B23001,06055,2008,1,6.2357,1.9947,70994.0,"Napa County, California",county
+B23001,06055,2009,1,9.7291,2.2109,70500.0,"Napa County, California",county
+B23001,06055,2010,1,9.6433,2.1308,69686.0,"Napa County, California",county
+B23025,06055,2011,1,9.4978,1.6382,71817.0,"Napa County, California",county
+B23025,06055,2012,1,9.6065,1.6431,74429.0,"Napa County, California",county
+B23025,06055,2013,1,8.0535,1.4699,75868.0,"Napa County, California",county
+B23025,06055,2014,1,5.0491,0.9221,73063.0,"Napa County, California",county
+B23025,06055,2015,1,4.356,1.3172,73921.0,"Napa County, California",county
+B23025,06055,2016,1,4.8941,1.4592,77603.0,"Napa County, California",county
+B23025,06055,2017,1,4.3787,1.5709,75662.0,"Napa County, California",county
+B23025,06055,2018,1,5.5035,1.7121,72954.0,"Napa County, California",county
+B23025,06055,2019,1,3.2676,0.9052,71796.0,"Napa County, California",county
+B23025,06055,2021,1,6.3806,1.2348,72423.0,"Napa County, California",county
+B23025,06055,2022,1,6.2206,1.5025,69415.0,"Napa County, California",county
+B23025,06055,2023,1,3.7292,1.2859,72884.0,"Napa County, California",county
+B23025,06055,2024,1,4.5065,1.5127,70209.0,"Napa County, California",county
+B23025,06055,2025,1,4.9918,1.4562,69795.0,"Napa County, California",county
+B23001,06055,2009,5,6.483,0.7554,68533.0,"Napa County, California",county
+B23025,06055,2014,5,8.3866,0.6768,73474.0,"Napa County, California",county
+B23025,06055,2019,5,4.4728,0.719,74472.0,"Napa County, California",county
+B23025,06055,2024,5,5.2011,0.6499,71043.0,"Napa County, California",county
+B23001,06057,2005,1,8.3087,2.8652,48130.0,"Nevada County, California",county
+B23001,06057,2006,1,5.3896,2.0115,51933.0,"Nevada County, California",county
+B23001,06057,2009,1,9.6697,2.436,48895.0,"Nevada County, California",county
+B23001,06057,2010,1,12.6651,2.8473,48898.0,"Nevada County, California",county
+B23025,06057,2011,1,11.9024,3.2489,47965.0,"Nevada County, California",county
+B23025,06057,2012,1,10.0397,2.44,47053.0,"Nevada County, California",county
+B23025,06057,2013,1,8.4537,2.2882,42857.0,"Nevada County, California",county
+B23025,06057,2014,1,8.4609,2.5025,45799.0,"Nevada County, California",county
+B23025,06057,2015,1,8.2237,2.4024,44858.0,"Nevada County, California",county
+B23025,06057,2016,1,4.9951,1.9035,43503.0,"Nevada County, California",county
+B23025,06057,2017,1,3.4869,1.2031,49241.0,"Nevada County, California",county
+B23025,06057,2018,1,3.4033,1.321,46073.0,"Nevada County, California",county
+B23025,06057,2019,1,1.9452,1.0687,45909.0,"Nevada County, California",county
+B23025,06057,2021,1,6.1047,1.8862,48504.0,"Nevada County, California",county
+B23025,06057,2022,1,3.7788,1.6064,43585.0,"Nevada County, California",county
+B23025,06057,2023,1,5.6794,2.5133,44617.0,"Nevada County, California",county
+B23025,06057,2024,1,4.9796,2.324,49884.0,"Nevada County, California",county
+B23025,06057,2025,1,4.5204,1.9707,47606.0,"Nevada County, California",county
+B23001,06057,2009,5,7.2351,1.0274,48486.0,"Nevada County, California",county
+B23025,06057,2014,5,10.6731,1.1594,46781.0,"Nevada County, California",county
+B23025,06057,2019,5,4.6177,0.7326,46192.0,"Nevada County, California",county
+B23025,06057,2024,5,5.4377,0.9718,46582.0,"Nevada County, California",county
+B23001,06059,2005,1,5.4346,0.391,1500737.0,"Orange County, California",county
+B23001,06059,2006,1,4.692,0.3029,1538059.0,"Orange County, California",county
+B23001,06059,2007,1,4.9498,0.3058,1546967.0,"Orange County, California",county
+B23001,06059,2008,1,6.0268,0.3335,1588791.0,"Orange County, California",county
+B23001,06059,2009,1,9.41,0.4019,1595613.0,"Orange County, California",county
+B23001,06059,2010,1,10.9902,0.4299,1588882.0,"Orange County, California",county
+B23025,06059,2011,1,9.6267,0.3934,1598314.0,"Orange County, California",county
+B23025,06059,2012,1,9.0215,0.4195,1625295.0,"Orange County, California",county
+B23025,06059,2013,1,7.762,0.4008,1636274.0,"Orange County, California",county
+B23025,06059,2014,1,6.3999,0.3037,1647819.0,"Orange County, California",county
+B23025,06059,2015,1,5.5496,0.316,1650785.0,"Orange County, California",county
+B23025,06059,2016,1,5.0332,0.2819,1670535.0,"Orange County, California",county
+B23025,06059,2017,1,4.2421,0.2424,1678738.0,"Orange County, California",county
+B23025,06059,2018,1,4.103,0.2362,1682775.0,"Orange County, California",county
+B23025,06059,2019,1,4.0622,0.2936,1690386.0,"Orange County, California",county
+B23025,06059,2021,1,7.5178,0.39,1679697.0,"Orange County, California",county
+B23025,06059,2022,1,4.1897,0.3628,1684344.0,"Orange County, California",county
+B23025,06059,2023,1,4.1555,0.3456,1691451.0,"Orange County, California",county
+B23025,06059,2024,1,4.1917,0.29,1711590.0,"Orange County, California",county
+B23025,06059,2025,1,4.6422,0.3923,1691306.0,"Orange County, California",county
+B23001,06059,2009,5,6.2301,0.1531,1553898.0,"Orange County, California",county
+B23025,06059,2014,5,8.786,0.1767,1621070.0,"Orange County, California",county
+B23025,06059,2019,5,4.6232,0.1162,1669327.0,"Orange County, California",county
+B23025,06059,2024,5,5.4045,0.1876,1692091.0,"Orange County, California",county
+B23001,06061,2005,1,4.2264,0.9428,158597.0,"Placer County, California",county
+B23001,06061,2006,1,4.9705,0.973,169237.0,"Placer County, California",county
+B23001,06061,2007,1,5.0374,1.0095,176340.0,"Placer County, California",county
+B23001,06061,2008,1,5.2181,0.9489,176348.0,"Placer County, California",county
+B23001,06061,2009,1,9.5627,1.308,177240.0,"Placer County, California",county
+B23001,06061,2010,1,11.1664,1.4566,170717.0,"Placer County, California",county
+B23025,06061,2011,1,10.9376,1.4961,172936.0,"Placer County, California",county
+B23025,06061,2012,1,10.9224,1.4874,177251.0,"Placer County, California",county
+B23025,06061,2013,1,7.9355,0.9731,180342.0,"Placer County, California",county
+B23025,06061,2014,1,6.3054,1.0166,178624.0,"Placer County, California",county
+B23025,06061,2015,1,5.9649,0.9719,177254.0,"Placer County, California",county
+B23025,06061,2016,1,4.8374,0.9336,183693.0,"Placer County, California",county
+B23025,06061,2017,1,3.9877,0.6735,186648.0,"Placer County, California",county
+B23025,06061,2018,1,4.0105,0.7966,187632.0,"Placer County, California",county
+B23025,06061,2019,1,2.9637,0.5764,196443.0,"Placer County, California",county
+B23025,06061,2021,1,4.7882,0.8207,198594.0,"Placer County, California",county
+B23025,06061,2022,1,4.0213,0.8245,208091.0,"Placer County, California",county
+B23025,06061,2023,1,4.7294,0.9806,208802.0,"Placer County, California",county
+B23025,06061,2024,1,4.6246,0.8913,215154.0,"Placer County, California",county
+B23025,06061,2025,1,4.2648,0.7835,210115.0,"Placer County, California",county
+B23001,06061,2009,5,5.6315,0.4161,165621.0,"Placer County, California",county
+B23025,06061,2014,5,9.3425,0.5225,176280.0,"Placer County, California",county
+B23025,06061,2019,5,4.2432,0.3371,186227.0,"Placer County, California",county
+B23025,06061,2024,5,4.7961,0.3997,206228.0,"Placer County, California",county
+B23001,06063,2009,5,9.0761,2.8673,9817.0,"Plumas County, California",county
+B23025,06063,2014,5,16.6973,3.4662,8714.0,"Plumas County, California",county
+B23025,06063,2019,5,5.372,1.9154,8172.0,"Plumas County, California",county
+B23025,06063,2024,5,9.1525,2.8357,7681.0,"Plumas County, California",county
+B23001,06065,2005,1,6.8971,0.5733,891712.0,"Riverside County, California",county
+B23001,06065,2006,1,7.4282,0.551,952021.0,"Riverside County, California",county
+B23001,06065,2007,1,7.848,0.5195,978957.0,"Riverside County, California",county
+B23001,06065,2008,1,9.9236,0.6571,1006770.0,"Riverside County, California",county
+B23001,06065,2009,1,14.2588,0.7073,994952.0,"Riverside County, California",county
+B23001,06065,2010,1,16.3298,0.6974,1021664.0,"Riverside County, California",county
+B23025,06065,2011,1,15.6592,0.8031,1023172.0,"Riverside County, California",county
+B23025,06065,2012,1,14.7067,0.5474,1035138.0,"Riverside County, California",county
+B23025,06065,2013,1,12.9242,0.4609,1055364.0,"Riverside County, California",county
+B23025,06065,2014,1,11.7555,0.5194,1068909.0,"Riverside County, California",county
+B23025,06065,2015,1,9.5683,0.4912,1084910.0,"Riverside County, California",county
+B23025,06065,2016,1,8.2656,0.4663,1093958.0,"Riverside County, California",county
+B23025,06065,2017,1,7.7782,0.4889,1128396.0,"Riverside County, California",county
+B23025,06065,2018,1,6.517,0.4162,1144128.0,"Riverside County, California",county
+B23025,06065,2019,1,5.7825,0.4064,1140865.0,"Riverside County, California",county
+B23025,06065,2021,1,8.6731,0.5577,1160889.0,"Riverside County, California",county
+B23025,06065,2022,1,5.2821,0.3939,1209756.0,"Riverside County, California",county
+B23025,06065,2023,1,5.1094,0.3462,1216592.0,"Riverside County, California",county
+B23025,06065,2024,1,5.5279,0.4407,1236086.0,"Riverside County, California",county
+B23025,06065,2025,1,6.1707,0.6143,1230948.0,"Riverside County, California",county
+B23001,06065,2009,5,9.1693,0.2537,935672.0,"Riverside County, California",county
+B23025,06065,2014,5,14.3311,0.2682,1044996.0,"Riverside County, California",county
+B23025,06065,2019,5,7.4686,0.2014,1116090.0,"Riverside County, California",county
+B23025,06065,2024,5,6.5011,0.2113,1191323.0,"Riverside County, California",county
+B23001,06067,2005,1,7.2,0.6987,656112.0,"Sacramento County, California",county
+B23001,06067,2006,1,7.2569,0.5888,680801.0,"Sacramento County, California",county
+B23001,06067,2007,1,7.5406,0.5567,695836.0,"Sacramento County, California",county
+B23001,06067,2008,1,8.7725,0.6321,711100.0,"Sacramento County, California",county
+B23001,06067,2009,1,12.9317,0.7479,694556.0,"Sacramento County, California",county
+B23001,06067,2010,1,14.8595,0.7884,699524.0,"Sacramento County, California",county
+B23025,06067,2011,1,14.9912,0.8702,713427.0,"Sacramento County, California",county
+B23025,06067,2012,1,14.1697,0.7472,716545.0,"Sacramento County, California",county
+B23025,06067,2013,1,12.3227,0.7018,705622.0,"Sacramento County, California",county
+B23025,06067,2014,1,9.9734,0.6553,717602.0,"Sacramento County, California",county
+B23025,06067,2015,1,8.2665,0.5644,731857.0,"Sacramento County, California",county
+B23025,06067,2016,1,6.61,0.507,737697.0,"Sacramento County, California",county
+B23025,06067,2017,1,6.5705,0.5182,754810.0,"Sacramento County, California",county
+B23025,06067,2018,1,5.523,0.4435,765346.0,"Sacramento County, California",county
+B23025,06067,2019,1,5.5454,0.6859,785288.0,"Sacramento County, California",county
+B23025,06067,2021,1,7.5878,0.5555,794515.0,"Sacramento County, California",county
+B23025,06067,2022,1,5.1878,0.4286,803321.0,"Sacramento County, California",county
+B23025,06067,2023,1,6.3246,0.6587,812687.0,"Sacramento County, California",county
+B23025,06067,2024,1,6.2106,0.4749,826897.0,"Sacramento County, California",county
+B23025,06067,2025,1,6.5587,0.6345,837509.0,"Sacramento County, California",county
+B23001,06067,2009,5,8.7726,0.271,684790.0,"Sacramento County, California",county
+B23025,06067,2014,5,13.0927,0.3126,712617.0,"Sacramento County, California",county
+B23025,06067,2019,5,6.522,0.2733,753280.0,"Sacramento County, California",county
+B23025,06067,2024,5,6.7121,0.2773,805946.0,"Sacramento County, California",county
+B23025,06069,2021,1,4.1107,2.1472,35006.0,"San Benito County, California",county
+B23025,06069,2022,1,2.8699,1.5245,34252.0,"San Benito County, California",county
+B23025,06069,2023,1,4.4364,2.5414,36561.0,"San Benito County, California",county
+B23025,06069,2024,1,6.655,2.5034,37070.0,"San Benito County, California",county
+B23025,06069,2025,1,7.6321,2.6098,37277.0,"San Benito County, California",county
+B23001,06069,2009,5,8.731,1.5494,28084.0,"San Benito County, California",county
+B23025,06069,2014,5,14.0348,1.4541,29384.0,"San Benito County, California",county
+B23025,06069,2019,5,6.8645,0.9055,31510.0,"San Benito County, California",county
+B23025,06069,2024,5,5.3813,1.019,35029.0,"San Benito County, California",county
+B23001,06071,2005,1,7.7676,0.6562,862827.0,"San Bernardino County, California",county
+B23001,06071,2006,1,7.2889,0.522,920594.0,"San Bernardino County, California",county
+B23001,06071,2007,1,7.8503,0.5485,936638.0,"San Bernardino County, California",county
+B23001,06071,2008,1,10.1573,0.6457,957319.0,"San Bernardino County, California",county
+B23001,06071,2009,1,14.4977,0.7449,940653.0,"San Bernardino County, California",county
+B23001,06071,2010,1,16.1647,0.7495,943952.0,"San Bernardino County, California",county
+B23025,06071,2011,1,16.2029,0.9349,942772.0,"San Bernardino County, California",county
+B23025,06071,2012,1,13.6679,0.6708,926533.0,"San Bernardino County, California",county
+B23025,06071,2013,1,12.1458,0.6661,938248.0,"San Bernardino County, California",county
+B23025,06071,2014,1,11.245,0.6857,948237.0,"San Bernardino County, California",county
+B23025,06071,2015,1,9.5426,0.5217,969547.0,"San Bernardino County, California",county
+B23025,06071,2016,1,8.5573,0.4958,971706.0,"San Bernardino County, California",county
+B23025,06071,2017,1,8.1731,0.4773,981704.0,"San Bernardino County, California",county
+B23025,06071,2018,1,6.7426,0.4408,1014949.0,"San Bernardino County, California",county
+B23025,06071,2019,1,5.8597,0.5332,1013014.0,"San Bernardino County, California",county
+B23025,06071,2021,1,8.8179,0.6611,1027707.0,"San Bernardino County, California",county
+B23025,06071,2022,1,6.2524,0.4353,1054590.0,"San Bernardino County, California",county
+B23025,06071,2023,1,6.1935,0.4343,1072858.0,"San Bernardino County, California",county
+B23025,06071,2024,1,5.8758,0.4635,1069579.0,"San Bernardino County, California",county
+B23025,06071,2025,1,6.8435,0.5405,1073107.0,"San Bernardino County, California",county
+B23001,06071,2009,5,9.462,0.2591,907417.0,"San Bernardino County, California",county
+B23025,06071,2014,5,13.9082,0.2742,944000.0,"San Bernardino County, California",county
+B23025,06071,2019,5,7.6622,0.1996,990400.0,"San Bernardino County, California",county
+B23025,06071,2024,5,7.1089,0.2465,1046624.0,"San Bernardino County, California",county
+B23001,06073,2005,1,5.459,0.3804,1380486.0,"San Diego County, California",county
+B23001,06073,2006,1,5.0142,0.3131,1427295.0,"San Diego County, California",county
+B23001,06073,2007,1,6.1007,0.3848,1459067.0,"San Diego County, California",county
+B23001,06073,2008,1,6.8997,0.3718,1476118.0,"San Diego County, California",county
+B23001,06073,2009,1,9.5849,0.4483,1494691.0,"San Diego County, California",county
+B23001,06073,2010,1,11.2832,0.5034,1519528.0,"San Diego County, California",county
+B23025,06073,2011,1,10.9616,0.4564,1546188.0,"San Diego County, California",county
+B23025,06073,2012,1,9.6146,0.4007,1563286.0,"San Diego County, California",county
+B23025,06073,2013,1,8.9609,0.4393,1572337.0,"San Diego County, California",county
+B23025,06073,2014,1,7.4964,0.3126,1622633.0,"San Diego County, California",county
+B23025,06073,2015,1,6.9416,0.3804,1668702.0,"San Diego County, California",county
+B23025,06073,2016,1,6.2393,0.4026,1678100.0,"San Diego County, California",county
+B23025,06073,2017,1,5.8503,0.3178,1711291.0,"San Diego County, California",county
+B23025,06073,2018,1,5.3575,0.3487,1697366.0,"San Diego County, California",county
+B23025,06073,2019,1,5.6199,0.4236,1721606.0,"San Diego County, California",county
+B23025,06073,2021,1,8.517,0.4082,1680193.0,"San Diego County, California",county
+B23025,06073,2022,1,4.7673,0.3368,1681735.0,"San Diego County, California",county
+B23025,06073,2023,1,4.6889,0.2588,1699115.0,"San Diego County, California",county
+B23025,06073,2024,1,5.1263,0.3691,1720024.0,"San Diego County, California",county
+B23025,06073,2025,1,6.0696,0.3958,1681968.0,"San Diego County, California",county
+B23001,06073,2009,5,6.7298,0.167,1471125.0,"San Diego County, California",county
+B23025,06073,2014,5,9.5942,0.1931,1572162.0,"San Diego County, California",county
+B23025,06073,2019,5,6.002,0.1396,1690177.0,"San Diego County, California",county
+B23025,06073,2024,5,6.11,0.1891,1689384.0,"San Diego County, California",county
+B23001,06075,2005,1,6.6523,0.7035,419885.0,"San Francisco County, California",county
+B23001,06075,2006,1,5.802,0.6301,430267.0,"San Francisco County, California",county
+B23001,06075,2007,1,4.8745,0.6425,450670.0,"San Francisco County, California",county
+B23001,06075,2008,1,6.0517,0.7127,482129.0,"San Francisco County, California",county
+B23001,06075,2009,1,9.7106,0.8719,494407.0,"San Francisco County, California",county
+B23001,06075,2010,1,9.0234,0.7574,490967.0,"San Francisco County, California",county
+B23025,06075,2011,1,7.4466,0.675,486947.0,"San Francisco County, California",county
+B23025,06075,2012,1,7.7219,0.7115,495551.0,"San Francisco County, California",county
+B23025,06075,2013,1,7.253,0.6079,516822.0,"San Francisco County, California",county
+B23025,06075,2014,1,6.1925,0.5517,525656.0,"San Francisco County, California",county
+B23025,06075,2015,1,5.1044,0.5025,533555.0,"San Francisco County, California",county
+B23025,06075,2016,1,4.5428,0.5218,535701.0,"San Francisco County, California",county
+B23025,06075,2017,1,3.7919,0.4996,555626.0,"San Francisco County, California",county
+B23025,06075,2018,1,3.6898,0.4602,557213.0,"San Francisco County, California",county
+B23025,06075,2019,1,3.7226,0.4397,559900.0,"San Francisco County, California",county
+B23025,06075,2021,1,8.3756,0.9233,489407.0,"San Francisco County, California",county
+B23025,06075,2022,1,3.6818,0.4659,489627.0,"San Francisco County, California",county
+B23025,06075,2023,1,4.8806,0.5414,493296.0,"San Francisco County, California",county
+B23025,06075,2024,1,5.8245,0.6363,509860.0,"San Francisco County, California",county
+B23025,06075,2025,1,5.9111,0.7064,497675.0,"San Francisco County, California",county
+B23001,06075,2009,5,6.6271,0.3113,474594.0,"San Francisco County, California",county
+B23025,06075,2014,5,7.5884,0.2968,504958.0,"San Francisco County, California",county
+B23025,06075,2019,5,4.2156,0.2162,546541.0,"San Francisco County, California",county
+B23025,06075,2024,5,6.0927,0.3219,507262.0,"San Francisco County, California",county
+B23001,06077,2005,1,9.5098,1.1215,302132.0,"San Joaquin County, California",county
+B23001,06077,2006,1,9.0594,0.9452,314404.0,"San Joaquin County, California",county
+B23001,06077,2007,1,9.3064,1.0223,304383.0,"San Joaquin County, California",county
+B23001,06077,2008,1,11.8177,1.1461,319190.0,"San Joaquin County, California",county
+B23001,06077,2009,1,15.4273,1.2825,315532.0,"San Joaquin County, California",county
+B23001,06077,2010,1,17.3942,1.2662,320629.0,"San Joaquin County, California",county
+B23025,06077,2011,1,18.0477,1.1346,322517.0,"San Joaquin County, California",county
+B23025,06077,2012,1,15.9705,1.0855,321248.0,"San Joaquin County, California",county
+B23025,06077,2013,1,13.3542,1.0494,320843.0,"San Joaquin County, California",county
+B23025,06077,2014,1,11.1308,0.8768,326130.0,"San Joaquin County, California",county
+B23025,06077,2015,1,11.1321,0.9665,329130.0,"San Joaquin County, California",county
+B23025,06077,2016,1,8.7507,1.0506,335025.0,"San Joaquin County, California",county
+B23025,06077,2017,1,6.3801,0.8366,335608.0,"San Joaquin County, California",county
+B23025,06077,2018,1,6.0474,0.5765,347358.0,"San Joaquin County, California",county
+B23025,06077,2019,1,6.2338,0.8778,348181.0,"San Joaquin County, California",county
+B23025,06077,2021,1,9.0178,0.9428,362594.0,"San Joaquin County, California",county
+B23025,06077,2022,1,6.6998,0.8166,385059.0,"San Joaquin County, California",county
+B23025,06077,2023,1,6.5575,0.9113,395059.0,"San Joaquin County, California",county
+B23025,06077,2024,1,7.9043,0.8704,393190.0,"San Joaquin County, California",county
+B23025,06077,2025,1,8.0042,0.9592,405076.0,"San Joaquin County, California",county
+B23001,06077,2009,5,10.8086,0.4514,302362.0,"San Joaquin County, California",county
+B23025,06077,2014,5,14.9895,0.5155,324173.0,"San Joaquin County, California",county
+B23025,06077,2019,5,7.7575,0.3859,339463.0,"San Joaquin County, California",county
+B23025,06077,2024,5,7.5651,0.4017,379834.0,"San Joaquin County, California",county
+B23001,06079,2005,1,7.1934,1.49,121986.0,"San Luis Obispo County, California",county
+B23001,06079,2006,1,5.3457,1.2696,129731.0,"San Luis Obispo County, California",county
+B23001,06079,2007,1,5.6128,1.286,129170.0,"San Luis Obispo County, California",county
+B23001,06079,2008,1,6.208,1.405,136323.0,"San Luis Obispo County, California",county
+B23001,06079,2009,1,8.7006,1.3691,135439.0,"San Luis Obispo County, California",county
+B23001,06079,2010,1,11.8464,1.6961,132665.0,"San Luis Obispo County, California",county
+B23025,06079,2011,1,9.5137,1.5971,131001.0,"San Luis Obispo County, California",county
+B23025,06079,2012,1,6.8776,1.0926,137140.0,"San Luis Obispo County, California",county
+B23025,06079,2013,1,5.8342,1.1425,136796.0,"San Luis Obispo County, California",county
+B23025,06079,2014,1,5.6998,1.1579,131425.0,"San Luis Obispo County, California",county
+B23025,06079,2015,1,4.9311,1.1236,135589.0,"San Luis Obispo County, California",county
+B23025,06079,2016,1,3.8023,0.9191,141387.0,"San Luis Obispo County, California",county
+B23025,06079,2017,1,3.7624,1.0,136986.0,"San Luis Obispo County, California",county
+B23025,06079,2018,1,4.8478,0.9979,134948.0,"San Luis Obispo County, California",county
+B23025,06079,2019,1,3.3917,0.8322,139253.0,"San Luis Obispo County, California",county
+B23025,06079,2021,1,7.5116,1.4918,136921.0,"San Luis Obispo County, California",county
+B23025,06079,2022,1,4.073,1.0164,142353.0,"San Luis Obispo County, California",county
+B23025,06079,2023,1,4.4342,0.9875,140633.0,"San Luis Obispo County, California",county
+B23025,06079,2024,1,5.0671,1.2141,137454.0,"San Luis Obispo County, California",county
+B23025,06079,2025,1,4.7452,1.2715,132659.0,"San Luis Obispo County, California",county
+B23001,06079,2009,5,6.7364,0.6472,130648.0,"San Luis Obispo County, California",county
+B23025,06079,2014,5,8.0252,0.5305,132919.0,"San Luis Obispo County, California",county
+B23025,06079,2019,5,4.0303,0.3938,137209.0,"San Luis Obispo County, California",county
+B23025,06079,2024,5,5.4785,0.5045,138011.0,"San Luis Obispo County, California",county
+B23001,06081,2005,1,6.6778,0.8118,355269.0,"San Mateo County, California",county
+B23001,06081,2006,1,4.8391,0.6253,375522.0,"San Mateo County, California",county
+B23001,06081,2007,1,4.6733,0.6249,382811.0,"San Mateo County, California",county
+B23001,06081,2008,1,5.0705,0.6558,392094.0,"San Mateo County, California",county
+B23001,06081,2009,1,8.463,0.8306,394661.0,"San Mateo County, California",county
+B23001,06081,2010,1,8.9258,0.8204,397802.0,"San Mateo County, California",county
+B23025,06081,2011,1,8.9173,0.8273,400457.0,"San Mateo County, California",county
+B23025,06081,2012,1,7.7884,0.8051,411225.0,"San Mateo County, California",county
+B23025,06081,2013,1,6.7658,0.6808,416464.0,"San Mateo County, California",county
+B23025,06081,2014,1,4.8103,0.5067,418874.0,"San Mateo County, California",county
+B23025,06081,2015,1,4.9987,0.5004,422007.0,"San Mateo County, California",county
+B23025,06081,2016,1,3.3234,0.4555,428535.0,"San Mateo County, California",county
+B23025,06081,2017,1,3.5762,0.4669,433704.0,"San Mateo County, California",county
+B23025,06081,2018,1,3.8444,0.517,434788.0,"San Mateo County, California",county
+B23025,06081,2019,1,2.8402,0.4741,433885.0,"San Mateo County, California",county
+B23025,06081,2021,1,6.5208,0.7352,406915.0,"San Mateo County, California",county
+B23025,06081,2022,1,3.3319,0.5114,398689.0,"San Mateo County, California",county
+B23025,06081,2023,1,3.7473,0.5458,401565.0,"San Mateo County, California",county
+B23025,06081,2024,1,3.9679,0.6407,421185.0,"San Mateo County, California",county
+B23025,06081,2025,1,5.034,0.7617,420120.0,"San Mateo County, California",county
+B23001,06081,2009,5,6.1135,0.2989,379469.0,"San Mateo County, California",county
+B23025,06081,2014,5,7.4051,0.2728,410138.0,"San Mateo County, California",county
+B23025,06081,2019,5,3.7377,0.2536,430851.0,"San Mateo County, California",county
+B23025,06081,2024,5,4.7753,0.3036,413189.0,"San Mateo County, California",county
+B23001,06083,2005,1,5.1128,0.9177,188056.0,"Santa Barbara County, California",county
+B23001,06083,2006,1,5.4638,0.8151,194516.0,"Santa Barbara County, California",county
+B23001,06083,2007,1,5.8339,0.9114,201085.0,"Santa Barbara County, California",county
+B23001,06083,2008,1,5.0399,0.8881,206137.0,"Santa Barbara County, California",county
+B23001,06083,2009,1,9.0227,1.1411,202534.0,"Santa Barbara County, California",county
+B23001,06083,2010,1,11.1625,1.3084,210724.0,"Santa Barbara County, California",county
+B23025,06083,2011,1,10.0613,1.1765,222089.0,"Santa Barbara County, California",county
+B23025,06083,2012,1,9.2249,1.1634,211320.0,"Santa Barbara County, California",county
+B23025,06083,2013,1,7.8678,1.0757,223748.0,"Santa Barbara County, California",county
+B23025,06083,2014,1,6.8366,1.1026,220943.0,"Santa Barbara County, California",county
+B23025,06083,2015,1,6.2288,0.9298,228357.0,"Santa Barbara County, California",county
+B23025,06083,2016,1,5.8097,0.977,228807.0,"Santa Barbara County, California",county
+B23025,06083,2017,1,5.6556,0.8214,232460.0,"Santa Barbara County, California",county
+B23025,06083,2018,1,5.9301,0.9548,223874.0,"Santa Barbara County, California",county
+B23025,06083,2019,1,4.6266,0.7948,225653.0,"Santa Barbara County, California",county
+B23025,06083,2021,1,7.307,1.1034,219734.0,"Santa Barbara County, California",county
+B23025,06083,2022,1,5.3252,1.0714,221587.0,"Santa Barbara County, California",county
+B23025,06083,2023,1,6.0616,1.1173,216875.0,"Santa Barbara County, California",county
+B23025,06083,2024,1,6.463,1.1613,219450.0,"Santa Barbara County, California",county
+B23025,06083,2025,1,6.2687,1.1756,216104.0,"Santa Barbara County, California",county
+B23001,06083,2009,5,6.4374,0.4061,198062.0,"Santa Barbara County, California",county
+B23025,06083,2014,5,8.9144,0.4458,218119.0,"Santa Barbara County, California",county
+B23025,06083,2019,5,5.8022,0.4192,226585.0,"Santa Barbara County, California",county
+B23025,06083,2024,5,6.4175,0.5244,219992.0,"Santa Barbara County, California",county
+B23001,06085,2005,1,6.6968,0.4912,859188.0,"Santa Clara County, California",county
+B23001,06085,2006,1,5.9187,0.4217,888725.0,"Santa Clara County, California",county
+B23001,06085,2007,1,5.4344,0.426,908116.0,"Santa Clara County, California",county
+B23001,06085,2008,1,5.8696,0.4481,942224.0,"Santa Clara County, California",county
+B23001,06085,2009,1,10.4217,0.5968,947322.0,"Santa Clara County, California",county
+B23001,06085,2010,1,11.1703,0.5879,938885.0,"Santa Clara County, California",county
+B23025,06085,2011,1,9.9931,0.5523,954330.0,"Santa Clara County, California",county
+B23025,06085,2012,1,8.6953,0.4881,967882.0,"Santa Clara County, California",county
+B23025,06085,2013,1,8.1688,0.4451,991106.0,"Santa Clara County, California",county
+B23025,06085,2014,1,6.2233,0.3243,1012999.0,"Santa Clara County, California",county
+B23025,06085,2015,1,5.3197,0.4202,1021727.0,"Santa Clara County, California",county
+B23025,06085,2016,1,4.7339,0.3441,1028000.0,"Santa Clara County, California",county
+B23025,06085,2017,1,4.0193,0.3285,1055188.0,"Santa Clara County, California",county
+B23025,06085,2018,1,3.9232,0.3132,1055631.0,"Santa Clara County, California",county
+B23025,06085,2019,1,3.4539,0.3738,1057967.0,"Santa Clara County, California",county
+B23025,06085,2021,1,6.0325,0.3813,1021919.0,"Santa Clara County, California",county
+B23025,06085,2022,1,3.8081,0.3503,1033315.0,"Santa Clara County, California",county
+B23025,06085,2023,1,4.2411,0.3966,1056517.0,"Santa Clara County, California",county
+B23025,06085,2024,1,5.2332,0.4514,1083291.0,"Santa Clara County, California",county
+B23025,06085,2025,1,5.2168,0.5323,1073444.0,"Santa Clara County, California",county
+B23001,06085,2009,5,6.9961,0.2166,901889.0,"Santa Clara County, California",county
+B23025,06085,2014,5,8.8205,0.2074,974738.0,"Santa Clara County, California",county
+B23025,06085,2019,5,4.2765,0.1371,1043729.0,"Santa Clara County, California",county
+B23025,06085,2024,5,4.8666,0.1883,1050468.0,"Santa Clara County, California",county
+B23001,06087,2005,1,5.6681,1.1724,135071.0,"Santa Cruz County, California",county
+B23001,06087,2006,1,7.5244,1.3231,137020.0,"Santa Cruz County, California",county
+B23001,06087,2007,1,6.6586,1.1748,139715.0,"Santa Cruz County, California",county
+B23001,06087,2008,1,6.4816,1.1906,140274.0,"Santa Cruz County, California",county
+B23001,06087,2009,1,9.9031,1.4679,131848.0,"Santa Cruz County, California",county
+B23001,06087,2010,1,10.0342,1.7368,130584.0,"Santa Cruz County, California",county
+B23025,06087,2011,1,8.3896,1.1469,140376.0,"Santa Cruz County, California",county
+B23025,06087,2012,1,8.0603,1.4314,146087.0,"Santa Cruz County, California",county
+B23025,06087,2013,1,8.606,1.3531,141389.0,"Santa Cruz County, California",county
+B23025,06087,2014,1,6.4121,1.4716,141389.0,"Santa Cruz County, California",county
+B23025,06087,2015,1,5.1149,1.263,139201.0,"Santa Cruz County, California",county
+B23025,06087,2016,1,5.8466,1.1831,144442.0,"Santa Cruz County, California",county
+B23025,06087,2017,1,7.3485,1.5616,148575.0,"Santa Cruz County, California",county
+B23025,06087,2018,1,6.6036,1.438,144966.0,"Santa Cruz County, California",county
+B23025,06087,2019,1,4.2541,1.1325,147036.0,"Santa Cruz County, California",county
+B23025,06087,2021,1,7.6861,1.4118,142127.0,"Santa Cruz County, California",county
+B23025,06087,2022,1,4.3598,1.0789,137850.0,"Santa Cruz County, California",county
+B23025,06087,2023,1,5.77,1.4344,138162.0,"Santa Cruz County, California",county
+B23025,06087,2024,1,5.4931,1.1207,135187.0,"Santa Cruz County, California",county
+B23025,06087,2025,1,6.7626,1.3996,132257.0,"Santa Cruz County, California",county
+B23001,06087,2009,5,7.5404,0.5513,136903.0,"Santa Cruz County, California",county
+B23025,06087,2014,5,8.7283,0.6523,141792.0,"Santa Cruz County, California",county
+B23025,06087,2019,5,5.7123,0.5284,144670.0,"Santa Cruz County, California",county
+B23025,06087,2024,5,6.1186,0.6158,139492.0,"Santa Cruz County, California",county
+B23001,06089,2005,1,9.2804,1.9764,79619.0,"Shasta County, California",county
+B23001,06089,2006,1,10.2576,2.186,83626.0,"Shasta County, California",county
+B23001,06089,2007,1,6.268,1.5177,84605.0,"Shasta County, California",county
+B23001,06089,2008,1,10.7717,2.4133,84713.0,"Shasta County, California",county
+B23001,06089,2009,1,14.2196,2.1912,83026.0,"Shasta County, California",county
+B23001,06089,2010,1,15.5151,2.4703,75778.0,"Shasta County, California",county
+B23025,06089,2011,1,13.9416,2.1352,78535.0,"Shasta County, California",county
+B23025,06089,2012,1,11.7878,2.3703,79336.0,"Shasta County, California",county
+B23025,06089,2013,1,10.4369,1.8441,74457.0,"Shasta County, California",county
+B23025,06089,2014,1,8.0649,1.5087,77930.0,"Shasta County, California",county
+B23025,06089,2015,1,5.6878,1.3638,76691.0,"Shasta County, California",county
+B23025,06089,2016,1,6.0678,1.3768,77507.0,"Shasta County, California",county
+B23025,06089,2017,1,4.2544,1.2014,79589.0,"Shasta County, California",county
+B23025,06089,2018,1,8.2938,2.0793,75948.0,"Shasta County, California",county
+B23025,06089,2019,1,5.0455,1.5556,81379.0,"Shasta County, California",county
+B23025,06089,2021,1,8.7264,2.2954,81156.0,"Shasta County, California",county
+B23025,06089,2022,1,5.4342,1.6196,82441.0,"Shasta County, California",county
+B23025,06089,2023,1,4.5145,1.2927,81183.0,"Shasta County, California",county
+B23025,06089,2024,1,5.015,1.2385,83789.0,"Shasta County, California",county
+B23025,06089,2025,1,5.9258,2.0603,80496.0,"Shasta County, California",county
+B23001,06089,2009,5,10.493,0.9402,81664.0,"Shasta County, California",county
+B23025,06089,2014,5,12.2161,0.8345,77316.0,"Shasta County, California",county
+B23025,06089,2019,5,5.4582,0.5294,78414.0,"Shasta County, California",county
+B23025,06089,2024,5,6.3201,0.7124,82262.0,"Shasta County, California",county
+B23001,06091,2009,5,8.9729,9.3165,1772.0,"Sierra County, California",county
+B23025,06091,2014,5,7.0325,3.6865,1294.0,"Sierra County, California",county
+B23025,06091,2019,5,5.3025,3.9134,1339.0,"Sierra County, California",county
+B23025,06091,2024,5,12.6307,6.3925,1243.0,"Sierra County, California",county
+B23001,06093,2009,5,10.5606,1.5573,19516.0,"Siskiyou County, California",county
+B23025,06093,2014,5,14.3799,1.5399,18950.0,"Siskiyou County, California",county
+B23025,06093,2019,5,7.1264,0.9137,17807.0,"Siskiyou County, California",county
+B23025,06093,2024,5,7.8917,1.3388,18247.0,"Siskiyou County, California",county
+B23001,06095,2005,1,6.4752,1.0484,189693.0,"Solano County, California",county
+B23001,06095,2006,1,7.7693,1.1049,201433.0,"Solano County, California",county
+B23001,06095,2007,1,7.9224,1.183,199144.0,"Solano County, California",county
+B23001,06095,2008,1,6.6715,1.0254,200929.0,"Solano County, California",county
+B23001,06095,2009,1,11.1409,1.2698,205693.0,"Solano County, California",county
+B23001,06095,2010,1,13.3218,1.45,208718.0,"Solano County, California",county
+B23025,06095,2011,1,13.0548,1.4137,209088.0,"Solano County, California",county
+B23025,06095,2012,1,13.632,1.3889,209448.0,"Solano County, California",county
+B23025,06095,2013,1,11.4725,1.2745,207504.0,"Solano County, California",county
+B23025,06095,2014,1,10.0354,1.0688,214402.0,"Solano County, California",county
+B23025,06095,2015,1,8.6938,1.0623,212150.0,"Solano County, California",county
+B23025,06095,2016,1,6.6395,1.0582,219443.0,"Solano County, California",county
+B23025,06095,2017,1,6.7329,1.2157,221033.0,"Solano County, California",county
+B23025,06095,2018,1,4.5607,0.851,226696.0,"Solano County, California",county
+B23025,06095,2019,1,4.0212,0.8751,224509.0,"Solano County, California",county
+B23025,06095,2021,1,7.2794,1.0701,221844.0,"Solano County, California",county
+B23025,06095,2022,1,5.9497,1.2102,217188.0,"Solano County, California",county
+B23025,06095,2023,1,4.9324,0.9664,221334.0,"Solano County, California",county
+B23025,06095,2024,1,6.756,1.0823,219522.0,"Solano County, California",county
+B23025,06095,2025,1,6.7278,1.3503,231070.0,"Solano County, California",county
+B23001,06095,2009,5,7.9477,0.4955,198447.0,"Solano County, California",county
+B23025,06095,2014,5,12.0766,0.5635,209132.0,"Solano County, California",county
+B23025,06095,2019,5,5.9913,0.4349,220169.0,"Solano County, California",county
+B23025,06095,2024,5,6.4563,0.477,220729.0,"Solano County, California",county
+B23001,06097,2005,1,5.9325,1.0462,235602.0,"Sonoma County, California",county
+B23001,06097,2006,1,5.6645,0.8329,249058.0,"Sonoma County, California",county
+B23001,06097,2007,1,5.1046,0.8438,245347.0,"Sonoma County, California",county
+B23001,06097,2008,1,6.275,0.9377,253531.0,"Sonoma County, California",county
+B23001,06097,2009,1,10.218,1.0461,256732.0,"Sonoma County, California",county
+B23001,06097,2010,1,12.3832,1.227,260037.0,"Sonoma County, California",county
+B23025,06097,2011,1,10.2246,1.0737,258583.0,"Sonoma County, California",county
+B23025,06097,2012,1,9.4527,0.9518,257663.0,"Sonoma County, California",county
+B23025,06097,2013,1,8.3555,1.0333,260319.0,"Sonoma County, California",county
+B23025,06097,2014,1,6.9618,0.7986,266857.0,"Sonoma County, California",county
+B23025,06097,2015,1,5.7862,0.8198,265424.0,"Sonoma County, California",county
+B23025,06097,2016,1,4.55,0.7423,266837.0,"Sonoma County, California",county
+B23025,06097,2017,1,3.8297,0.7236,269631.0,"Sonoma County, California",county
+B23025,06097,2018,1,4.4573,0.8595,272113.0,"Sonoma County, California",county
+B23025,06097,2019,1,3.4402,0.677,268068.0,"Sonoma County, California",county
+B23025,06097,2021,1,6.861,0.776,257891.0,"Sonoma County, California",county
+B23025,06097,2022,1,3.9168,0.7123,257456.0,"Sonoma County, California",county
+B23025,06097,2023,1,3.9932,0.6494,262269.0,"Sonoma County, California",county
+B23025,06097,2024,1,5.0803,0.7835,258015.0,"Sonoma County, California",county
+B23025,06097,2025,1,5.4936,1.0391,251164.0,"Sonoma County, California",county
+B23001,06097,2009,5,6.6111,0.3839,246388.0,"Sonoma County, California",county
+B23025,06097,2014,5,9.577,0.4439,259934.0,"Sonoma County, California",county
+B23025,06097,2019,5,4.3544,0.3326,267732.0,"Sonoma County, California",county
+B23025,06097,2024,5,5.7051,0.4922,258155.0,"Sonoma County, California",county
+B23001,06099,2005,1,11.4924,1.5342,229570.0,"Stanislaus County, California",county
+B23001,06099,2006,1,9.8184,1.1826,237534.0,"Stanislaus County, California",county
+B23001,06099,2007,1,9.9536,1.2156,234127.0,"Stanislaus County, California",county
+B23001,06099,2008,1,10.7864,1.2372,243770.0,"Stanislaus County, California",county
+B23001,06099,2009,1,15.7897,1.4372,239909.0,"Stanislaus County, California",county
+B23001,06099,2010,1,17.0798,1.4139,239956.0,"Stanislaus County, California",county
+B23025,06099,2011,1,18.1696,1.7609,243676.0,"Stanislaus County, California",county
+B23025,06099,2012,1,17.2115,1.498,244052.0,"Stanislaus County, California",county
+B23025,06099,2013,1,15.9276,1.6416,250327.0,"Stanislaus County, California",county
+B23025,06099,2014,1,13.9102,1.3571,244282.0,"Stanislaus County, California",county
+B23025,06099,2015,1,11.3229,1.1558,243383.0,"Stanislaus County, California",county
+B23025,06099,2016,1,10.3888,1.3728,251406.0,"Stanislaus County, California",county
+B23025,06099,2017,1,7.9231,0.9215,257249.0,"Stanislaus County, California",county
+B23025,06099,2018,1,8.8018,1.4473,251631.0,"Stanislaus County, California",county
+B23025,06099,2019,1,7.0941,0.998,255015.0,"Stanislaus County, California",county
+B23025,06099,2021,1,9.3084,1.1991,261645.0,"Stanislaus County, California",county
+B23025,06099,2022,1,6.8793,0.8886,263239.0,"Stanislaus County, California",county
+B23025,06099,2023,1,6.6024,0.9902,266767.0,"Stanislaus County, California",county
+B23025,06099,2024,1,8.2519,1.2163,266362.0,"Stanislaus County, California",county
+B23025,06099,2025,1,9.1395,1.1084,268263.0,"Stanislaus County, California",county
+B23001,06099,2009,5,11.1354,0.5617,231901.0,"Stanislaus County, California",county
+B23025,06099,2014,5,16.3358,0.711,245289.0,"Stanislaus County, California",county
+B23025,06099,2019,5,9.0846,0.4258,250975.0,"Stanislaus County, California",county
+B23025,06099,2024,5,7.9835,0.5224,261978.0,"Stanislaus County, California",county
+B23001,06101,2005,1,9.3856,2.5963,41585.0,"Sutter County, California",county
+B23001,06101,2006,1,9.8465,2.8289,43904.0,"Sutter County, California",county
+B23001,06101,2007,1,11.8788,2.9385,44609.0,"Sutter County, California",county
+B23001,06101,2008,1,11.8749,3.0988,45533.0,"Sutter County, California",county
+B23001,06101,2009,1,14.5586,2.9991,42868.0,"Sutter County, California",county
+B23001,06101,2010,1,17.8338,3.5451,43698.0,"Sutter County, California",county
+B23025,06101,2011,1,17.2138,3.9584,43651.0,"Sutter County, California",county
+B23025,06101,2012,1,12.861,2.6382,42905.0,"Sutter County, California",county
+B23025,06101,2013,1,12.4985,2.7541,42669.0,"Sutter County, California",county
+B23025,06101,2014,1,12.23,2.1432,44358.0,"Sutter County, California",county
+B23025,06101,2015,1,12.5238,3.1348,42000.0,"Sutter County, California",county
+B23025,06101,2016,1,8.6629,1.9238,43219.0,"Sutter County, California",county
+B23025,06101,2017,1,6.9675,1.958,41292.0,"Sutter County, California",county
+B23025,06101,2018,1,8.979,2.4632,44092.0,"Sutter County, California",county
+B23025,06101,2019,1,5.5519,1.7866,43030.0,"Sutter County, California",county
+B23025,06101,2021,1,11.3456,2.7749,45727.0,"Sutter County, California",county
+B23025,06101,2022,1,8.726,2.6554,44350.0,"Sutter County, California",county
+B23025,06101,2023,1,6.4911,1.6021,44800.0,"Sutter County, California",county
+B23025,06101,2024,1,5.0372,1.8348,46871.0,"Sutter County, California",county
+B23025,06101,2025,1,8.5708,3.3477,45095.0,"Sutter County, California",county
+B23001,06101,2009,5,11.1578,1.2568,42607.0,"Sutter County, California",county
+B23025,06101,2014,5,13.9809,1.3253,43452.0,"Sutter County, California",county
+B23025,06101,2019,5,8.2934,0.9369,42576.0,"Sutter County, California",county
+B23025,06101,2024,5,7.1596,1.1847,46022.0,"Sutter County, California",county
+B23025,06103,2019,1,9.5135,3.9787,28097.0,"Tehama County, California",county
+B23025,06103,2021,1,7.4699,3.6079,27564.0,"Tehama County, California",county
+B23025,06103,2022,1,6.8597,3.2127,25657.0,"Tehama County, California",county
+B23025,06103,2023,1,3.7336,2.0298,27721.0,"Tehama County, California",county
+B23025,06103,2024,1,6.5392,2.6758,28979.0,"Tehama County, California",county
+B23025,06103,2025,1,6.1816,2.4792,28245.0,"Tehama County, California",county
+B23001,06103,2009,5,9.8007,1.5872,25794.0,"Tehama County, California",county
+B23025,06103,2014,5,16.0791,2.271,26836.0,"Tehama County, California",county
+B23025,06103,2019,5,8.6008,1.8281,26951.0,"Tehama County, California",county
+B23025,06103,2024,5,5.8509,1.2085,27534.0,"Tehama County, California",county
+B23001,06105,2009,5,10.9263,3.9798,5592.0,"Trinity County, California",county
+B23025,06105,2014,5,13.0078,3.1945,5366.0,"Trinity County, California",county
+B23025,06105,2019,5,8.8217,3.6526,4897.0,"Trinity County, California",county
+B23025,06105,2024,5,8.3851,3.4133,5629.0,"Trinity County, California",county
+B23001,06107,2005,1,10.2481,1.2562,173106.0,"Tulare County, California",county
+B23001,06107,2006,1,9.389,1.261,181904.0,"Tulare County, California",county
+B23001,06107,2007,1,10.2037,1.3223,180493.0,"Tulare County, California",county
+B23001,06107,2008,1,9.1731,1.2336,190524.0,"Tulare County, California",county
+B23001,06107,2009,1,13.8424,1.4998,190827.0,"Tulare County, California",county
+B23001,06107,2010,1,16.4414,1.6773,202513.0,"Tulare County, California",county
+B23025,06107,2011,1,16.2724,1.5394,199891.0,"Tulare County, California",county
+B23025,06107,2012,1,13.5663,1.4125,197039.0,"Tulare County, California",county
+B23025,06107,2013,1,13.0363,1.6241,190836.0,"Tulare County, California",county
+B23025,06107,2014,1,8.1362,1.1163,191454.0,"Tulare County, California",county
+B23025,06107,2015,1,9.34,1.1293,187613.0,"Tulare County, California",county
+B23025,06107,2016,1,8.7068,1.2345,189956.0,"Tulare County, California",county
+B23025,06107,2017,1,10.5969,1.4679,204380.0,"Tulare County, California",county
+B23025,06107,2018,1,10.302,1.4375,203251.0,"Tulare County, California",county
+B23025,06107,2019,1,8.8144,1.9404,207366.0,"Tulare County, California",county
+B23025,06107,2021,1,10.1232,1.5373,205232.0,"Tulare County, California",county
+B23025,06107,2022,1,6.4756,1.033,212458.0,"Tulare County, California",county
+B23025,06107,2023,1,8.2478,1.0471,216252.0,"Tulare County, California",county
+B23025,06107,2024,1,10.3343,1.4362,229402.0,"Tulare County, California",county
+B23025,06107,2025,1,11.9857,1.597,218251.0,"Tulare County, California",county
+B23001,06107,2009,5,10.4011,0.5511,179586.0,"Tulare County, California",county
+B23025,06107,2014,5,13.512,0.6805,197506.0,"Tulare County, California",county
+B23025,06107,2019,5,9.5384,0.5861,197528.0,"Tulare County, California",county
+B23025,06107,2024,5,9.3115,0.6255,215454.0,"Tulare County, California",county
+B23001,06109,2009,5,8.9266,1.6904,23570.0,"Tuolumne County, California",county
+B23025,06109,2014,5,15.177,2.1531,22936.0,"Tuolumne County, California",county
+B23025,06109,2019,5,5.2192,0.8894,22149.0,"Tuolumne County, California",county
+B23025,06109,2024,5,8.2208,1.7422,22881.0,"Tuolumne County, California",county
+B23001,06111,2005,1,5.0621,0.6662,393077.0,"Ventura County, California",county
+B23001,06111,2006,1,5.0886,0.5685,411053.0,"Ventura County, California",county
+B23001,06111,2007,1,5.563,0.6773,407115.0,"Ventura County, California",county
+B23001,06111,2008,1,6.3263,0.7051,411539.0,"Ventura County, California",county
+B23001,06111,2009,1,9.0958,0.814,411201.0,"Ventura County, California",county
+B23001,06111,2010,1,10.2257,0.8634,431587.0,"Ventura County, California",county
+B23025,06111,2011,1,10.7385,0.7812,437222.0,"Ventura County, California",county
+B23025,06111,2012,1,10.1043,0.842,436111.0,"Ventura County, California",county
+B23025,06111,2013,1,7.7293,0.6118,437375.0,"Ventura County, California",county
+B23025,06111,2014,1,7.9587,0.9373,436378.0,"Ventura County, California",county
+B23025,06111,2015,1,6.7031,0.6487,434756.0,"Ventura County, California",county
+B23025,06111,2016,1,4.9711,0.6,439724.0,"Ventura County, California",county
+B23025,06111,2017,1,5.1992,0.6058,442320.0,"Ventura County, California",county
+B23025,06111,2018,1,4.3754,0.4883,438249.0,"Ventura County, California",county
+B23025,06111,2019,1,4.0668,0.5654,436662.0,"Ventura County, California",county
+B23025,06111,2021,1,7.4568,0.6217,434313.0,"Ventura County, California",county
+B23025,06111,2022,1,3.9588,0.5932,432708.0,"Ventura County, California",county
+B23025,06111,2023,1,5.2828,0.6378,430625.0,"Ventura County, California",county
+B23025,06111,2024,1,5.2458,0.6726,438638.0,"Ventura County, California",county
+B23025,06111,2025,1,4.7776,0.7148,429044.0,"Ventura County, California",county
+B23001,06111,2009,5,6.2086,0.2988,402493.0,"Ventura County, California",county
+B23025,06111,2014,5,9.3826,0.2936,434911.0,"Ventura County, California",county
+B23025,06111,2019,5,5.0994,0.2467,438092.0,"Ventura County, California",county
+B23025,06111,2024,5,5.7294,0.3451,431630.0,"Ventura County, California",county
+B23001,06113,2005,1,7.4708,1.6299,91155.0,"Yolo County, California",county
+B23001,06113,2006,1,6.8649,1.7001,93680.0,"Yolo County, California",county
+B23001,06113,2007,1,6.8959,1.5651,101538.0,"Yolo County, California",county
+B23001,06113,2008,1,7.558,1.6724,103374.0,"Yolo County, California",county
+B23001,06113,2009,1,10.7824,1.9715,101712.0,"Yolo County, California",county
+B23001,06113,2010,1,13.0095,2.3026,99904.0,"Yolo County, California",county
+B23025,06113,2011,1,12.0347,1.8306,101066.0,"Yolo County, California",county
+B23025,06113,2012,1,10.8563,1.7779,103028.0,"Yolo County, California",county
+B23025,06113,2013,1,9.0608,1.6993,99837.0,"Yolo County, California",county
+B23025,06113,2014,1,6.4347,1.3604,99477.0,"Yolo County, California",county
+B23025,06113,2015,1,7.8668,1.5656,105812.0,"Yolo County, California",county
+B23025,06113,2016,1,6.1571,1.4913,101493.0,"Yolo County, California",county
+B23025,06113,2017,1,6.9101,1.6961,109015.0,"Yolo County, California",county
+B23025,06113,2018,1,5.7915,1.0778,104722.0,"Yolo County, California",county
+B23025,06113,2019,1,5.4069,1.2769,108177.0,"Yolo County, California",county
+B23025,06113,2021,1,6.538,1.3432,109360.0,"Yolo County, California",county
+B23025,06113,2022,1,5.2049,1.7064,114297.0,"Yolo County, California",county
+B23025,06113,2023,1,4.9642,1.3638,117058.0,"Yolo County, California",county
+B23025,06113,2024,1,9.2408,2.0766,111408.0,"Yolo County, California",county
+B23025,06113,2025,1,7.9048,1.8195,110325.0,"Yolo County, California",county
+B23001,06113,2009,5,8.1996,0.8163,97054.0,"Yolo County, California",county
+B23025,06113,2014,5,9.6054,0.7028,101381.0,"Yolo County, California",county
+B23025,06113,2019,5,6.1947,0.6054,105929.0,"Yolo County, California",county
+B23025,06113,2024,5,6.125,0.8345,111266.0,"Yolo County, California",county
+B23001,06115,2006,1,11.7142,3.7321,30877.0,"Yuba County, California",county
+B23001,06115,2007,1,10.2961,3.2404,32255.0,"Yuba County, California",county
+B23001,06115,2008,1,10.7629,3.1608,33504.0,"Yuba County, California",county
+B23001,06115,2009,1,18.9917,4.3343,29971.0,"Yuba County, California",county
+B23001,06115,2010,1,21.7214,4.8739,31324.0,"Yuba County, California",county
+B23025,06115,2011,1,21.1184,3.7384,29865.0,"Yuba County, California",county
+B23025,06115,2012,1,17.5791,3.7135,30121.0,"Yuba County, California",county
+B23025,06115,2013,1,18.4973,4.2321,29480.0,"Yuba County, California",county
+B23025,06115,2014,1,13.3864,3.6943,30038.0,"Yuba County, California",county
+B23025,06115,2015,1,9.0863,2.5936,31300.0,"Yuba County, California",county
+B23025,06115,2016,1,8.7358,2.6033,31434.0,"Yuba County, California",county
+B23025,06115,2017,1,3.287,1.6605,33526.0,"Yuba County, California",county
+B23025,06115,2018,1,8.2703,2.7585,32768.0,"Yuba County, California",county
+B23025,06115,2019,1,7.825,3.0146,31476.0,"Yuba County, California",county
+B23025,06115,2021,1,5.794,2.046,34536.0,"Yuba County, California",county
+B23025,06115,2022,1,7.182,2.5229,38694.0,"Yuba County, California",county
+B23025,06115,2023,1,8.2212,3.1251,37099.0,"Yuba County, California",county
+B23025,06115,2024,1,5.7499,2.1561,39896.0,"Yuba County, California",county
+B23025,06115,2025,1,7.3273,3.6747,38964.0,"Yuba County, California",county
+B23001,06115,2009,5,12.1166,1.5536,30454.0,"Yuba County, California",county
+B23025,06115,2014,5,17.3451,1.602,29997.0,"Yuba County, California",county
+B23025,06115,2019,5,7.1518,1.0507,32118.0,"Yuba County, California",county
+B23025,06115,2024,5,6.8314,1.2396,36757.0,"Yuba County, California",county
+B23025,01,2021,1,5.3487,0.353,2314723.0,,state
+B23025,01,2022,1,4.3346,0.2647,2381733.0,,state
+B23025,01,2023,1,4.0125,0.2861,2394000.0,,state
+B23025,01,2024,1,4.2315,0.3097,2447875.0,,state
+B23025,01,2025,1,4.9195,0.3044,2487029.0,,state
+B23025,01,2024,5,4.6991,0.1267,2367787.0,,state
+B23025,02,2021,1,6.9785,0.6278,352556.0,,state
+B23025,02,2022,1,4.5576,0.5312,361685.0,,state
+B23025,02,2023,1,4.8228,0.6151,362965.0,,state
+B23025,02,2024,1,5.9611,0.6429,363709.0,,state
+B23025,02,2025,1,5.2066,0.7496,367646.0,,state
+B23025,02,2024,5,5.8526,0.3013,359445.0,,state
+B23025,04,2021,1,5.7909,0.2882,3518555.0,,state
+B23025,04,2022,1,4.2812,0.2418,3595613.0,,state
+B23025,04,2023,1,4.2531,0.2158,3648728.0,,state
+B23025,04,2024,1,4.5638,0.2179,3778884.0,,state
+B23025,04,2025,1,5.0761,0.2478,3741532.0,,state
+B23025,04,2024,5,5.0916,0.1142,3598840.0,,state
+B23025,05,2021,1,5.5308,0.3948,1400997.0,,state
+B23025,05,2022,1,4.4608,0.3315,1397919.0,,state
+B23025,05,2023,1,4.1602,0.3454,1435261.0,,state
+B23025,05,2024,1,3.8178,0.2923,1454780.0,,state
+B23025,05,2025,1,4.3168,0.3316,1498474.0,,state
+B23025,05,2024,5,4.9356,0.1582,1411269.0,,state
+B23001,06,2005,1,7.1681,0.1263,17244650.0,California,state
+B23001,06,2006,1,6.6142,0.1082,17926638.0,California,state
+B23001,06,2007,1,6.6356,0.1102,18057937.0,California,state
+B23001,06,2008,1,7.505,0.1164,18513990.0,California,state
+B23001,06,2009,1,11.2545,0.1369,18541318.0,California,state
+B23001,06,2010,1,12.7907,0.1458,18625515.0,California,state
+B23025,06,2011,1,12.3337,0.142,18737749.0,California,state
+B23025,06,2012,1,11.3643,0.1275,18929227.0,California,state
+B23025,06,2013,1,10.0466,0.1149,19046186.0,California,state
+B23025,06,2014,1,8.5002,0.1036,19276719.0,California,state
+B23025,06,2015,1,7.2872,0.1058,19463807.0,California,state
+B23025,06,2016,1,6.5102,0.1036,19620589.0,California,state
+B23025,06,2017,1,5.9117,0.1009,19936052.0,California,state
+B23025,06,2018,1,5.5326,0.094,20038676.0,California,state
+B23025,06,2019,1,5.0641,0.0965,20095761.0,California,state
+B23025,06,2021,1,8.3276,0.0997,19805371.0,California,state
+B23025,06,2022,1,5.3031,0.1045,20003799.0,California,state
+B23025,06,2023,1,5.5164,0.0801,20137422.0,California,state
+B23025,06,2024,1,5.9336,0.0967,20454381.0,California,state
+B23025,06,2025,1,6.2457,0.136,20261046.0,California,state
+B23001,06,2009,5,7.8555,0.0514,17961679.0,California,state
+B23025,06,2014,5,10.9858,0.0603,18975006.0,California,state
+B23025,06,2019,5,6.0596,0.0419,19790474.0,California,state
+B23025,06,2024,5,6.6052,0.0537,20068466.0,California,state
+B23025,08,2021,1,5.3166,0.243,3170677.0,,state
+B23025,08,2022,1,3.4905,0.1758,3244388.0,,state
+B23025,08,2023,1,3.7953,0.2013,3276030.0,,state
+B23025,08,2024,1,4.277,0.1954,3324268.0,,state
+B23025,08,2025,1,4.5222,0.2275,3324615.0,,state
+B23025,08,2024,5,4.6274,0.1001,3235476.0,,state
+B23025,09,2021,1,6.6801,0.3248,1940575.0,,state
+B23025,09,2022,1,4.7386,0.337,1954099.0,,state
+B23025,09,2023,1,4.5949,0.3519,1974868.0,,state
+B23025,09,2024,1,4.9483,0.3443,2002571.0,,state
+B23025,09,2025,1,5.6115,0.3823,2006112.0,,state
+B23025,09,2024,5,5.5946,0.1949,1959490.0,,state
+B23025,10,2021,1,5.5588,0.6184,488236.0,,state
+B23025,10,2022,1,4.2749,0.5753,520993.0,,state
+B23025,10,2023,1,3.4631,0.5062,522421.0,,state
+B23025,10,2024,1,5.1067,0.6578,535706.0,,state
+B23025,10,2025,1,4.5655,0.6883,534638.0,,state
+B23025,10,2024,5,5.1141,0.3341,514286.0,,state
+B23025,11,2021,1,8.2008,1.0622,387147.0,,state
+B23025,11,2022,1,5.1126,0.6808,395081.0,,state
+B23025,11,2023,1,5.2589,0.7933,406660.0,,state
+B23025,11,2024,1,5.6322,0.9278,412234.0,,state
+B23025,11,2025,1,7.2368,1.137,406918.0,,state
+B23025,11,2024,5,6.3476,0.4103,400406.0,,state
+B23025,12,2021,1,5.5995,0.1791,10575428.0,,state
+B23025,12,2022,1,3.9809,0.1365,10924091.0,,state
+B23025,12,2023,1,4.1099,0.144,11191144.0,,state
+B23025,12,2024,1,4.5555,0.1638,11737686.0,,state
+B23025,12,2025,1,4.4237,0.1469,11766683.0,,state
+B23025,12,2024,5,4.8253,0.08,11016578.0,,state
+B23025,13,2021,1,5.5335,0.2414,5327244.0,,state
+B23025,13,2022,1,4.1745,0.1922,5502894.0,,state
+B23025,13,2023,1,4.4225,0.1793,5593945.0,,state
+B23025,13,2024,1,4.6937,0.2385,5732629.0,,state
+B23025,13,2025,1,4.9157,0.1883,5777498.0,,state
+B23025,13,2024,5,5.1347,0.0948,5496061.0,,state
+B23025,15,2021,1,7.7133,0.5689,690200.0,,state
+B23025,15,2022,1,3.6282,0.344,699927.0,,state
+B23025,15,2023,1,3.5282,0.3633,692259.0,,state
+B23025,15,2024,1,3.3773,0.4145,710160.0,,state
+B23025,15,2025,1,3.2022,0.3435,704336.0,,state
+B23025,15,2024,5,4.919,0.2039,701694.0,,state
+B23025,16,2021,1,3.3085,0.401,932677.0,,state
+B23025,16,2022,1,2.9714,0.3339,949350.0,,state
+B23025,16,2023,1,3.593,0.3013,971173.0,,state
+B23025,16,2024,1,3.7298,0.3821,1002640.0,,state
+B23025,16,2025,1,3.4554,0.3544,1012897.0,,state
+B23025,16,2024,5,3.7333,0.1837,954904.0,,state
+B23025,17,2021,1,7.3588,0.2047,6562079.0,,state
+B23025,17,2022,1,4.7637,0.1933,6608621.0,,state
+B23025,17,2023,1,4.72,0.1764,6642661.0,,state
+B23025,17,2024,1,5.1275,0.2143,6762041.0,,state
+B23025,17,2025,1,5.5754,0.2217,6741453.0,,state
+B23025,17,2024,5,5.8383,0.09,6652134.0,,state
+B23025,18,2021,1,4.6806,0.229,3419218.0,,state
+B23025,18,2022,1,3.578,0.2036,3479919.0,,state
+B23025,18,2023,1,3.6405,0.1998,3515202.0,,state
+B23025,18,2024,1,4.0964,0.1876,3551668.0,,state
+B23025,18,2025,1,4.3576,0.2308,3571334.0,,state
+B23025,18,2024,5,4.2767,0.1108,3472016.0,,state
+B23025,19,2021,1,3.5902,0.2506,1676731.0,,state
+B23025,19,2022,1,2.948,0.2603,1708988.0,,state
+B23025,19,2023,1,2.7725,0.2357,1701453.0,,state
+B23025,19,2024,1,3.1819,0.2171,1729153.0,,state
+B23025,19,2025,1,3.4597,0.2651,1715114.0,,state
+B23025,19,2024,5,3.5796,0.1382,1699994.0,,state
+B23025,20,2021,1,4.3564,0.3483,1502947.0,,state
+B23025,20,2022,1,3.6281,0.2885,1511335.0,,state
+B23025,20,2023,1,3.2647,0.2778,1527460.0,,state
+B23025,20,2024,1,3.6714,0.2676,1554434.0,,state
+B23025,20,2025,1,3.5398,0.305,1549139.0,,state
+B23025,20,2024,5,3.8996,0.1425,1519375.0,,state
+B23025,21,2021,1,5.4417,0.3146,2106986.0,,state
+B23025,21,2022,1,4.3378,0.2645,2154704.0,,state
+B23025,21,2023,1,4.1129,0.2851,2174801.0,,state
+B23025,21,2024,1,4.8706,0.2949,2209971.0,,state
+B23025,21,2025,1,4.7855,0.3263,2203906.0,,state
+B23025,21,2024,5,4.8671,0.138,2152038.0,,state
+B23025,22,2021,1,7.632,0.3813,2119555.0,,state
+B23025,22,2022,1,5.4171,0.3477,2155084.0,,state
+B23025,22,2023,1,4.8755,0.2876,2135043.0,,state
+B23025,22,2024,1,5.1515,0.3336,2176191.0,,state
+B23025,22,2025,1,4.6441,0.3275,2187164.0,,state
+B23025,22,2024,5,6.2919,0.1709,2148164.0,,state
+B23025,23,2021,1,4.8706,0.391,706911.0,,state
+B23025,23,2022,1,3.2768,0.3619,719995.0,,state
+B23025,23,2023,1,3.1688,0.3429,731851.0,,state
+B23025,23,2024,1,2.7232,0.332,733781.0,,state
+B23025,23,2025,1,3.286,0.413,735050.0,,state
+B23025,23,2024,5,3.77,0.2032,719683.0,,state
+B23025,24,2021,1,5.8925,0.2565,3263025.0,,state
+B23025,24,2022,1,3.97,0.2155,3299405.0,,state
+B23025,24,2023,1,3.9744,0.2192,3326225.0,,state
+B23025,24,2024,1,4.3456,0.2182,3397200.0,,state
+B23025,24,2025,1,4.8252,0.2888,3372715.0,,state
+B23025,24,2024,5,4.8949,0.1118,3313651.0,,state
+B23025,25,2021,1,6.6125,0.233,3859910.0,,state
+B23025,25,2022,1,4.0833,0.1851,3872969.0,,state
+B23025,25,2023,1,3.9428,0.1845,3908554.0,,state
+B23025,25,2024,1,4.0706,0.1907,3994387.0,,state
+B23025,25,2025,1,4.9498,0.2172,3962639.0,,state
+B23025,25,2024,5,5.1539,0.1032,3911446.0,,state
+B23025,26,2021,1,6.9116,0.1809,4960466.0,,state
+B23025,26,2022,1,4.65,0.1662,5034322.0,,state
+B23025,26,2023,1,4.4636,0.1679,5048334.0,,state
+B23025,26,2024,1,4.4997,0.1571,5109095.0,,state
+B23025,26,2025,1,5.1108,0.2118,5107711.0,,state
+B23025,26,2024,5,5.7049,0.099,5018449.0,,state
+B23025,27,2021,1,4.8816,0.2005,3109756.0,,state
+B23025,27,2022,1,3.2116,0.1667,3108458.0,,state
+B23025,27,2023,1,3.0425,0.1667,3143975.0,,state
+B23025,27,2024,1,3.7183,0.2188,3174343.0,,state
+B23025,27,2025,1,3.8646,0.2347,3170644.0,,state
+B23025,27,2024,5,4.065,0.0931,3119042.0,,state
+B23025,28,2021,1,6.4045,0.5367,1311618.0,,state
+B23025,28,2022,1,4.9013,0.3538,1322376.0,,state
+B23025,28,2023,1,4.8127,0.3321,1343059.0,,state
+B23025,28,2024,1,4.6048,0.3176,1377664.0,,state
+B23025,28,2025,1,5.215,0.5103,1373412.0,,state
+B23025,28,2024,5,5.756,0.201,1332121.0,,state
+B23025,29,2021,1,4.6236,0.236,3081928.0,,state
+B23025,29,2022,1,3.7189,0.2219,3103274.0,,state
+B23025,29,2023,1,3.424,0.2105,3180243.0,,state
+B23025,29,2024,1,3.2502,0.1879,3185720.0,,state
+B23025,29,2025,1,3.6123,0.2329,3184539.0,,state
+B23025,29,2024,5,4.0171,0.1034,3120639.0,,state
+B23025,30,2021,1,3.9815,0.5009,549441.0,,state
+B23025,30,2022,1,3.0211,0.3816,577037.0,,state
+B23025,30,2023,1,2.7173,0.3718,578080.0,,state
+B23025,30,2024,1,2.9626,0.3819,589412.0,,state
+B23025,30,2025,1,2.8159,0.3233,583374.0,,state
+B23025,30,2024,5,3.6235,0.1832,568568.0,,state
+B23025,31,2021,1,2.6579,0.2489,1046926.0,,state
+B23025,31,2022,1,2.3314,0.2479,1049579.0,,state
+B23025,31,2023,1,2.6532,0.3012,1069514.0,,state
+B23025,31,2024,1,3.4002,0.304,1081853.0,,state
+B23025,31,2025,1,3.1837,0.3739,1090807.0,,state
+B23025,31,2024,5,3.035,0.1243,1056746.0,,state
+B23025,32,2021,1,9.6905,0.5218,1577568.0,,state
+B23025,32,2022,1,5.485,0.3574,1613389.0,,state
+B23025,32,2023,1,4.5626,0.2963,1631003.0,,state
+B23025,32,2024,1,6.283,0.485,1705372.0,,state
+B23025,32,2025,1,5.6773,0.5038,1723281.0,,state
+B23025,32,2024,5,6.9745,0.185,1612158.0,,state
+B23025,33,2021,1,3.6091,0.4208,773673.0,,state
+B23025,33,2022,1,2.5398,0.2884,773372.0,,state
+B23025,33,2023,1,2.5637,0.3122,786023.0,,state
+B23025,33,2024,1,2.7765,0.3465,791352.0,,state
+B23025,33,2025,1,2.5949,0.3688,787800.0,,state
+B23025,33,2024,5,3.3474,0.1865,775826.0,,state
+B23025,34,2021,1,8.058,0.2059,4903656.0,,state
+B23025,34,2022,1,5.0334,0.1949,4957313.0,,state
+B23025,34,2023,1,4.731,0.1936,5023152.0,,state
+B23025,34,2024,1,5.4064,0.2311,5145349.0,,state
+B23025,34,2025,1,5.2678,0.2435,5212633.0,,state
+B23025,34,2024,5,6.3135,0.0945,5003179.0,,state
+B23025,35,2021,1,7.8379,0.5825,953327.0,,state
+B23025,35,2022,1,4.7883,0.4412,984151.0,,state
+B23025,35,2023,1,4.7985,0.4324,995436.0,,state
+B23025,35,2024,1,5.2678,0.4082,1007957.0,,state
+B23025,35,2025,1,4.7285,0.43,1008613.0,,state
+B23025,35,2024,5,5.9608,0.2515,975902.0,,state
+B23025,36,2021,1,8.7427,0.1921,10110281.0,,state
+B23025,36,2022,1,5.1123,0.1349,10117576.0,,state
+B23025,36,2023,1,5.0125,0.1568,10107326.0,,state
+B23025,36,2024,1,5.3222,0.1471,10284583.0,,state
+B23025,36,2025,1,5.5648,0.1685,10410058.0,,state
+B23025,36,2024,5,6.3723,0.0647,10171766.0,,state
+B23025,37,2021,1,5.7884,0.1853,5190304.0,,state
+B23025,37,2022,1,3.7603,0.1747,5335954.0,,state
+B23025,37,2023,1,4.0324,0.1653,5449906.0,,state
+B23025,37,2024,1,3.9886,0.1723,5592551.0,,state
+B23025,37,2025,1,4.3861,0.234,5656847.0,,state
+B23025,37,2024,5,4.7201,0.0882,5336863.0,,state
+B23025,38,2021,1,2.8622,0.5575,406228.0,,state
+B23025,38,2022,1,2.1537,0.4445,417556.0,,state
+B23025,38,2023,1,2.8636,0.5823,422155.0,,state
+B23025,38,2024,1,1.9102,0.3933,427335.0,,state
+B23025,38,2025,1,2.0157,0.4077,432759.0,,state
+B23025,38,2024,5,2.7649,0.2053,417808.0,,state
+B23025,39,2021,1,5.445,0.1763,5922703.0,,state
+B23025,39,2022,1,3.7166,0.1657,5984422.0,,state
+B23025,39,2023,1,4.0381,0.1703,6027500.0,,state
+B23025,39,2024,1,3.9912,0.1683,6098736.0,,state
+B23025,39,2025,1,4.1953,0.1952,6100546.0,,state
+B23025,39,2024,5,4.7605,0.0917,5994779.0,,state
+B23025,40,2021,1,5.9329,0.2924,1892357.0,,state
+B23025,40,2022,1,4.1602,0.2303,1916016.0,,state
+B23025,40,2023,1,4.5861,0.2379,1936559.0,,state
+B23025,40,2024,1,4.6836,0.2662,1976114.0,,state
+B23025,40,2025,1,4.3483,0.2057,1982820.0,,state
+B23025,40,2024,5,4.9803,0.1287,1921413.0,,state
+B23025,41,2021,1,6.3571,0.33,2143749.0,,state
+B23025,41,2022,1,4.2558,0.2716,2188501.0,,state
+B23025,41,2023,1,4.1245,0.2453,2190250.0,,state
+B23025,41,2024,1,4.854,0.2409,2231984.0,,state
+B23025,41,2025,1,5.4497,0.4022,2208250.0,,state
+B23025,41,2024,5,5.3585,0.1489,2183462.0,,state
+B23025,42,2021,1,6.3638,0.192,6611539.0,,state
+B23025,42,2022,1,4.3007,0.1432,6689958.0,,state
+B23025,42,2023,1,4.2384,0.1574,6683272.0,,state
+B23025,42,2024,1,4.3452,0.1741,6802567.0,,state
+B23025,42,2025,1,4.5766,0.1888,6759036.0,,state
+B23025,42,2024,5,5.2555,0.083,6684175.0,,state
+B23025,44,2021,1,7.6572,0.758,591545.0,,state
+B23025,44,2022,1,4.5413,0.5866,587236.0,,state
+B23025,44,2023,1,4.7659,0.6109,587754.0,,state
+B23025,44,2024,1,5.0415,0.6071,610041.0,,state
+B23025,44,2025,1,4.341,0.6628,602994.0,,state
+B23025,44,2024,5,5.7938,0.3265,594253.0,,state
+B23025,45,2021,1,5.6465,0.2756,2475111.0,,state
+B23025,45,2022,1,4.3525,0.2213,2565719.0,,state
+B23025,45,2023,1,4.2892,0.227,2629504.0,,state
+B23025,45,2024,1,4.5035,0.2514,2700129.0,,state
+B23025,45,2025,1,4.6389,0.2674,2735234.0,,state
+B23025,45,2024,5,4.8895,0.1217,2560429.0,,state
+B23025,46,2021,1,2.795,0.4234,462358.0,,state
+B23025,46,2022,1,2.8061,0.4159,474292.0,,state
+B23025,46,2023,1,2.6255,0.4236,485323.0,,state
+B23025,46,2024,1,2.8076,0.535,494515.0,,state
+B23025,46,2025,1,2.4853,0.4672,492005.0,,state
+B23025,46,2024,5,2.9319,0.2155,475223.0,,state
+B23025,47,2021,1,5.2877,0.2724,3420157.0,,state
+B23025,47,2022,1,3.4377,0.1857,3534983.0,,state
+B23025,47,2023,1,3.9638,0.2115,3584501.0,,state
+B23025,47,2024,1,4.227,0.2051,3680703.0,,state
+B23025,47,2025,1,4.1724,0.2408,3711141.0,,state
+B23025,47,2024,5,4.6762,0.1178,3527571.0,,state
+B23025,48,2021,1,6.193,0.1594,14707042.0,,state
+B23025,48,2022,1,4.3996,0.1216,15249347.0,,state
+B23025,48,2023,1,4.3942,0.1142,15612815.0,,state
+B23025,48,2024,1,4.8348,0.1316,16034699.0,,state
+B23025,48,2025,1,5.2153,0.1505,16292791.0,,state
+B23025,48,2024,5,5.2676,0.0657,15233563.0,,state
+B23025,49,2021,1,3.4838,0.2444,1713461.0,,state
+B23025,49,2022,1,2.6912,0.2189,1783862.0,,state
+B23025,49,2023,1,3.3347,0.2292,1818709.0,,state
+B23025,49,2024,1,3.7772,0.2841,1868725.0,,state
+B23025,49,2025,1,4.012,0.289,1890568.0,,state
+B23025,49,2024,5,3.5603,0.1263,1778106.0,,state
+B23025,50,2021,1,4.2118,0.5689,347783.0,,state
+B23025,50,2022,1,2.8252,0.5291,354414.0,,state
+B23025,50,2023,1,2.6111,0.4273,355022.0,,state
+B23025,50,2024,1,2.6674,0.4088,358176.0,,state
+B23025,50,2025,1,2.7872,0.4826,352427.0,,state
+B23025,50,2024,5,3.5552,0.2258,352132.0,,state
+B23025,51,2021,1,4.7835,0.1901,4417746.0,,state
+B23025,51,2022,1,3.6125,0.1723,4459666.0,,state
+B23025,51,2023,1,3.6726,0.1772,4482631.0,,state
+B23025,51,2024,1,3.6203,0.1622,4546485.0,,state
+B23025,51,2025,1,4.1012,0.1743,4622977.0,,state
+B23025,51,2024,5,4.264,0.1078,4468236.0,,state
+B23025,53,2021,1,5.9077,0.2123,3928658.0,,state
+B23025,53,2022,1,4.0571,0.1979,4029420.0,,state
+B23025,53,2023,1,4.4817,0.2062,4069534.0,,state
+B23025,53,2024,1,4.8726,0.2134,4167685.0,,state
+B23025,53,2025,1,5.5051,0.2499,4179595.0,,state
+B23025,53,2024,5,5.0884,0.0926,4024423.0,,state
+B23025,54,2021,1,6.2308,0.55,769420.0,,state
+B23025,54,2022,1,4.7372,0.4455,772226.0,,state
+B23025,54,2023,1,4.5203,0.3907,793158.0,,state
+B23025,54,2024,1,4.6345,0.4195,804058.0,,state
+B23025,54,2025,1,5.102,0.4903,789221.0,,state
+B23025,54,2024,5,5.4189,0.2204,786889.0,,state
+B23025,55,2021,1,3.5486,0.2055,3101184.0,,state
+B23025,55,2022,1,2.7681,0.1614,3123424.0,,state
+B23025,55,2023,1,2.7663,0.1619,3143490.0,,state
+B23025,55,2024,1,3.0507,0.1923,3187642.0,,state
+B23025,55,2025,1,3.1599,0.1967,3165888.0,,state
+B23025,55,2024,5,3.2472,0.0886,3132770.0,,state
+B23025,56,2021,1,3.7411,0.7784,298603.0,,state
+B23025,56,2022,1,3.7722,0.5868,302447.0,,state
+B23025,56,2023,1,3.2325,0.6172,294568.0,,state
+B23025,56,2024,1,3.428,0.6506,307647.0,,state
+B23025,56,2025,1,4.3603,0.8334,298214.0,,state
+B23025,56,2024,5,3.7065,0.2911,299826.0,,state
+B23025,72,2021,1,13.0791,0.7313,1248968.0,,state
+B23025,72,2022,1,9.8888,0.5961,1291895.0,,state
+B23025,72,2023,1,9.1655,0.6301,1305263.0,,state
+B23025,72,2024,1,8.4477,0.5676,1325458.0,,state
+B23025,72,2025,1,8.5229,0.5903,1317815.0,,state
+B23025,72,2024,5,10.7394,0.2342,1289294.0,,state
+B23001,US,2005,1,6.9026,0.0403,146576413.0,United States,us
+B23001,US,2006,1,6.4169,0.0354,151203992.0,United States,us
+B23001,US,2007,1,6.3223,0.0352,152211303.0,United States,us
+B23001,US,2008,1,6.3747,0.0354,156225077.0,United States,us
+B23001,US,2009,1,9.8959,0.045,156044453.0,United States,us
+B23001,US,2010,1,10.8283,0.0458,155917013.0,United States,us
+B23025,US,2011,1,10.265,0.0416,156460172.0,United States,us
+B23025,US,2012,1,9.3731,0.0358,157703368.0,United States,us
+B23025,US,2013,1,8.4352,0.0395,158498347.0,United States,us
+B23025,US,2014,1,7.2269,0.0367,159550452.0,United States,us
+B23025,US,2015,1,6.2979,0.0323,160652483.0,United States,us
+B23025,US,2016,1,5.7503,0.0301,161879627.0,United States,us
+B23025,US,2017,1,5.281,0.0322,163703561.0,United States,us
+B23025,US,2018,1,4.9213,0.0283,164898275.0,United States,us
+B23025,US,2019,1,4.52,0.0278,166274373.0,United States,us
+B23025,US,2021,1,6.3031,0.0382,166900336.0,United States,us
+B23025,US,2022,1,4.2759,0.0303,169852882.0,United States,us
+B23025,US,2023,1,4.3064,0.0349,171742922.0,United States,us
+B23025,US,2024,1,4.627,0.0375,175408841.0,United States,us
+B23025,US,2025,1,4.876,0.0363,175854123.0,United States,us
+B23025,US,2024,5,5.2305,0.0225,170199520.0,United States,us

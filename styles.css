@@ -71,10 +71,37 @@ nav a:hover{background:#e0dcd2;color:var(--ink)}nav a:focus-visible{outline-offs
 .chart .halo{fill:none;stroke:var(--page);stroke-width:4;stroke-linecap:round;stroke-linejoin:round;opacity:.6}
 .chart .hit{fill:transparent}.chart .hit:hover,.chart .hit:focus{fill:rgba(34,33,29,.09);outline:none}.chart .hit:focus-visible{stroke:var(--focus);stroke-width:2}
 .key i.dash{width:20px;height:0;border-top:3px dotted var(--ink);vertical-align:3px}
-#trend,#who,#data,#cite{scroll-margin-top:62px}td:first-child{text-align:left;padding-left:0}
+#factors,#counties,#outcome,#trend,#who,#data,#cite{scroll-margin-top:62px}td:first-child{text-align:left;padding-left:0}
 .status{font:500 .8rem/1.5 var(--sans);color:var(--ink2);margin-top:14px}
 @media(max-width:1000px){.mark{display:none}nav{flex:1}nav a{flex:1;padding:0 8px}nav a:first-child{border-left:0}}
 @media(max-width:520px){nav a{font-size:.8rem;height:54px}.row{grid-template-columns:112px 1fr}th,td{padding:9px 5px}thead th{letter-spacing:.02em}}
 @media print{.top,.csv,#tip{display:none}.sec{break-inside:avoid}}
 .tm{display:flex;flex-wrap:wrap;gap:20px 24px;margin:0 0 20px}
 .role{font:700 .7rem/1.5 var(--sans);letter-spacing:.1em;text-transform:uppercase;color:var(--ink);margin:3px 0 12px}.team{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:16px 2px}.team li{min-width:104px}.team a{display:block;font:400 1rem/1.4 var(--serif);color:inherit;text-align:center;white-space:nowrap}.team a:hover{color:var(--new)}.team img{display:block;width:88px;height:88px;border-radius:50%;object-fit:cover;margin:0 auto 9px}
+/* This dashboard */
+:root{--worse:#c96f2e;--better:#5f7ec2;--same:#a7a295;--worse-ink:#94450f;--better-ink:#35559f}
+.pick{display:flex;flex-wrap:wrap;gap:16px 24px}.pick label{flex:1 1 220px;font:700 .7rem/1.4 var(--sans);letter-spacing:.09em;text-transform:uppercase}
+.pick select{display:block;width:100%;min-height:44px;margin-top:8px;padding:0 12px;font:400 1.05rem var(--serif);color:var(--ink);background:var(--page);border:1px solid var(--rule);border-radius:0;cursor:pointer}
+.pick select:focus-visible{outline:3px solid var(--focus);outline-offset:3px}
+.tblwrap .l{text-align:left}tr.on>*{background:var(--mint)}
+.pick+.tblwrap{margin-top:22px}
+td.worsened{color:var(--worse-ink);font-weight:700}td.improved{color:var(--better-ink);font-weight:700}td.unclear,td.none{color:var(--ink3)}
+td.worsened::before{content:"\25CF\00A0"}td.improved::before{content:"\25CB\00A0"}
+.stack{display:flex;gap:2px;height:22px}.stack i{display:block;min-width:2px}.stack i:hover{filter:brightness(1.1)}
+.split .row{grid-template-columns:200px 1fr}.split .n{display:flex;flex-wrap:wrap;gap:2px 14px;margin-top:5px;font:500 .78rem/1.4 var(--sans);color:var(--ink2)}
+.key i.none,.stack i.none{background:none;border:1px solid var(--mute)}
+#map{max-width:600px;margin:0 auto}#map svg{display:block;width:100%;height:auto;overflow:visible}
+#map path{stroke:var(--page);stroke-width:1.2;cursor:pointer;outline:none}#map path.none{stroke:var(--mute)}#map path:hover{filter:brightness(1.1)}
+#map .ring{fill:none;stroke:var(--ink);stroke-width:2.6;pointer-events:none;filter:none}#map path:focus-visible{stroke:var(--ink);stroke-width:2.6}
+.long{max-height:640px;overflow:auto;margin-top:0}.long thead th{position:sticky;top:0;background:var(--page);z-index:1;box-shadow:inset 0 -1px var(--rule)}.long tbody th{cursor:pointer}
+.long:focus-visible{outline:3px solid var(--focus);outline-offset:4px}
+.chart .ln{fill:none;stroke:var(--worse);stroke-width:2;stroke-linejoin:round;stroke-linecap:round}.chart .pt{fill:var(--worse);stroke:var(--page);stroke-width:2}
+.get{display:flex;flex-direction:column;align-items:flex-start;gap:12px}
+footer dd ul{margin:0 0 14px;padding-left:18px;max-width:76ch}footer dd li{margin-bottom:8px}
+@media(min-width:1001px){.tblwrap th[scope=row]{white-space:nowrap}}
+@media(max-width:760px){.kpi .n{font-size:.92rem}}
+@media(max-width:520px){.split .row{grid-template-columns:1fr;gap:6px}.long td{font-size:.8rem}}
+.hide{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.tblwrap{position:relative}@media(max-width:520px){#t-place th,#t-place td{padding:9px 4px}#t-place td{font-size:.8rem}}
+caption{text-align:left;font:700 .7rem/1.4 var(--sans);letter-spacing:.09em;text-transform:uppercase;padding-bottom:6px}
+@media(max-width:520px){nav a{padding:0 4px;font-size:.74rem}}
