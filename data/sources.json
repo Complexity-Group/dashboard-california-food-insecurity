@@ -1,0 +1,142 @@
+{
+ "page": "https://www.complexitygroup.org/dashboard-california-food-insecurity/",
+ "cite": "Complexity Group. (2026). California's Food Insecurity [Interactive dashboard]. https://www.complexitygroup.org/dashboard-california-food-insecurity/",
+ "license": "GNU General Public License v3.0, like the dashboard. The source data remain under their own terms.",
+ "about": [],
+ "files": {
+  "county_tracker": {
+   "title": "Five factors behind food insecurity, California and its 58 counties, 2025 compared with 2019",
+   "about": [
+    "unclear means that the change was too small to matter, or that the data cannot tell its direction.",
+    "The changes and their directions are Complexity Group’s calculations."
+   ],
+   "sources": [
+    {
+     "used_for": "Rent burden, poverty, income, and the residents with low incomes that CalFresh reach is measured against",
+     "owner": "US Census Bureau",
+     "source": "American Community Survey",
+     "link": "https://www.census.gov/programs-surveys/acs",
+     "license": "US government data, public domain in the United States"
+    },
+    {
+     "used_for": "Unemployment",
+     "owner": "California Employment Development Department",
+     "source": "Local Area Unemployment Statistics",
+     "link": "https://data.ca.gov/",
+     "license": "State of California data. No open license stated; see the publisher's conditions of use"
+    },
+    {
+     "used_for": "People who receive CalFresh",
+     "owner": "California Department of Social Services",
+     "source": "CalFresh data dashboard",
+     "link": "https://www.cdss.ca.gov/",
+     "license": "State of California data. No open license stated; see the publisher's conditions of use"
+    },
+    {
+     "used_for": "Grocery prices, for food cost compared with income",
+     "owner": "US Bureau of Labor Statistics",
+     "source": "Consumer Price Index, food at home, in part through FRED",
+     "link": "https://www.bls.gov/cpi/",
+     "license": "US government data, public domain in the United States"
+    }
+   ]
+  },
+  "food_prices": {
+   "title": "Grocery prices by area, fall 2019 to fall 2026",
+   "about": [
+    "Each fall is the average of the September and November price index. Changes are in percent.",
+    "The changes are Complexity Group’s calculations."
+   ],
+   "sources": [
+    {
+     "used_for": "Grocery prices",
+     "owner": "US Bureau of Labor Statistics",
+     "source": "Consumer Price Index, food at home, in part through FRED",
+     "link": "https://www.bls.gov/cpi/",
+     "license": "US government data, public domain in the United States"
+    }
+   ]
+  },
+  "chis": {
+   "title": "Food insecurity among California adults with low incomes, 2015 to 2025",
+   "about": [
+    "pct is the share of adults below 200% of the federal poverty level who could not afford enough food."
+   ],
+   "sources": [
+    {
+     "used_for": "Food insecurity among adults with low incomes, 2015",
+     "owner": "UCLA Center for Health Policy Research",
+     "source": "California Health Interview Survey, CHIS 2015, as published by Let’s Get Healthy California, a State of California website",
+     "link": "https://letsgethealthy.ca.gov/goals/creating-healthy-communities/increasing-food-access-and-affordability/",
+     "license": "No open license stated; see the publisher's terms of use"
+    },
+    {
+     "used_for": "Food insecurity among adults with low incomes, 2020 and 2022",
+     "owner": "UCLA Center for Health Policy Research",
+     "source": "California Health Interview Survey, CHIS 2020 and 2022, as published by UCLA",
+     "link": "https://newsroom.ucla.edu/releases/ucla-chis-2022-shows-increase-in-challenges-to-health",
+     "license": "No open license stated; see the publisher's terms of use"
+    },
+    {
+     "used_for": "Food insecurity among adults with low incomes, 2024",
+     "owner": "UCLA Center for Health Policy Research",
+     "source": "California Health Interview Survey, CHIS 2024, as published by UCLA",
+     "link": "https://newsroom.ucla.edu/releases/struggles-housing-health-costs-ucla-california-health-interview-survey",
+     "license": "No open license stated; see the publisher's terms of use"
+    },
+    {
+     "used_for": "Food insecurity among adults with low incomes, 2025",
+     "owner": "UCLA Center for Health Policy Research",
+     "source": "California Health Interview Survey, CHIS 2025, as published by UCLA",
+     "link": "https://newsroom.ucla.edu/releases/wildfires-heat-waves-healthcare-access-CHIS",
+     "license": "No open license stated; see the publisher's terms of use"
+    }
+   ]
+  },
+  "california-food-insufficiency-2024": {
+   "title": "California adults without enough to eat, 2024",
+   "about": [
+    "Millions of adults aged 18 and over whose household sometimes or often did not have enough to eat in the past seven days."
+   ],
+   "sources": [
+    {
+     "used_for": "Adults without enough to eat, in total, by race and by age",
+     "owner": "US Census Bureau",
+     "source": "Household Pulse Survey, 2024, cycles 1 to 9, Food Table 1, California",
+     "link": "https://www.census.gov/programs-surveys/household-pulse-survey/data/tables.2024.html",
+     "license": "US government data, public domain in the United States"
+    }
+   ]
+  },
+  "food_insufficiency": {
+   "title": "California adults without enough to eat by survey period, 2024. Saved copy of the Google Sheet that the page reads",
+   "about": [
+    "Millions of adults aged 18 and over whose household sometimes or often did not have enough to eat in the past seven days."
+   ],
+   "sources": [
+    {
+     "used_for": "Adults without enough to eat, in total, by race and by age",
+     "owner": "US Census Bureau",
+     "source": "Household Pulse Survey, 2024, cycles 1 to 9, Food Table 1, California",
+     "link": "https://www.census.gov/programs-surveys/household-pulse-survey/data/tables.2024.html",
+     "license": "US government data, public domain in the United States"
+    }
+   ]
+  },
+  "by_group": {
+   "title": "California adults without enough to eat by race and age, 2024. Saved copy of the Google Sheet that the page reads",
+   "about": [
+    "Numbers of people, not rates."
+   ],
+   "sources": [
+    {
+     "used_for": "Adults without enough to eat, in total, by race and by age",
+     "owner": "US Census Bureau",
+     "source": "Household Pulse Survey, 2024, cycles 1 to 9, Food Table 1, California",
+     "link": "https://www.census.gov/programs-surveys/household-pulse-survey/data/tables.2024.html",
+     "license": "US government data, public domain in the United States"
+    }
+   ]
+  }
+ }
+}

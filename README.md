@@ -12,8 +12,8 @@ It describes what has happened. It does not forecast, and nothing in it shows th
 
 | File | Contents |
 |---|---|
-| `index.html`, `app.js`, `styles.css` | The dashboard page. No outside libraries. The Newsreader and Manrope typefaces are built in ([SIL Open Font License 1.1](https://openfontlicense.org)). |
-| `data/` | The figures that the page reads, and the county outlines for the map. `food_insufficiency.csv` and `by_group.csv` are saved copies of the Google Sheet described below |
+| `index.html`, `app.js`, `downloads.js`, `styles.css` | The dashboard page. `downloads.js` makes the Excel and ZIP files. No outside libraries. The Newsreader and Manrope typefaces are built in ([SIL Open Font License 1.1](https://openfontlicense.org)). |
+| `data/` | The figures that the page reads, and the county outlines for the map. `food_insufficiency.csv` and `by_group.csv` are saved copies of the Google Sheet described below. `sources.json` lists the sources, links and licenses of each table, and credits Complexity Group. Every download carries them: an Excel file on its first sheet, a ZIP file in `SOURCES.txt` |
 | `source/` | Tables extracted from the original sources, which the scripts turn into the figures |
 | `scripts/` | Downloads the sources, fits the model, and writes the figures |
 | `sometimes_not_enough_graph.html`, `often_not_enough_graph.html`, `stacked_graph.html`, `piechart.html` | The original charts, made for embedding in another site. They use Chart.js 4.4.1 |
@@ -29,7 +29,7 @@ To see the page on your computer, run `python3 -m http.server` in this folder an
 - **Unemployment.** Official rates, not seasonally adjusted, averaged over the year. October 2025 was never published.
 - **CalFresh reach.** People who receive CalFresh per 100 residents below 200% of the federal poverty level (table C17002). February 2019 is left out.
 - **Food cost compared with income.** The rise in the food-at-home price index, divided by the rise in the income that marks the top of the lowest-earning fifth of households (table B19080). Prices are the average of September and November. Ten counties use the index of their own metro area, and the others use the West region.
-- **Food insecurity.** The share of adults below 200% of the federal poverty level who could not afford enough food. California Health Interview Survey, typed from the pages listed in `data/chis.csv`.
+- **Food insecurity.** The share of adults below 200% of the federal poverty level who could not afford enough food. California Health Interview Survey, typed from the pages listed in `source/chis.csv`.
 - **Adults without enough to eat, 2024.** US Census Bureau, Household Pulse Survey, 2024, cycles 1 to 9, Food Table 1, California. It counts adults aged 18 and over whose household sometimes or often did not have enough to eat in the past seven days. This is not comparable with the California Health Interview Survey, which asks a different question. The page reads a published Google Sheet and follows its changes. If the sheet cannot be reached, it uses the copies saved on December 26, 2026. The sheet lists the first period as ending February 24, 2024; the Census Bureau's date is February 5, and the page uses that.
 
 | Factor | A change counts as worsened or improved when it is |

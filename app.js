@@ -239,13 +239,22 @@ function drawPulse() {
   $('#tbl').innerHTML = '<caption>Millions of adults without enough to eat, 2024</caption><thead><tr><th scope="col">Period ending</th><th scope="col">Sometimes</th><th scope="col">Often</th><th scope="col">Total</th></tr></thead><tbody>'
     + rows.map((r) => `<tr><th scope="row">${day(r.date, { month: 'short', day: 'numeric', year: 'numeric' })}</th><td>${m2(r.sometimes)}</td><td>${m2(r.often)}</td><td>${m2(r.total)}</td></tr>`).join('') + '</tbody>';
 }
-$('#csv').addEventListener('click', () => {
-  if (!pulse) return;
-  const credit = ['US Census Bureau Household Pulse Survey 2024', 'Complexity Group'];
-  const out = ['table,item,sometimes_millions,often_millions,total_millions,source,gathered_by', ...pulse.rows.map((r) => ['period ending', r.date, r.sometimes, r.often, r.total, ...credit].join(',')),
-    ...pulse.groups.map((g) => [g.group, g.name, '', '', g.value / 1e6, ...credit].join(','))].join('\n') + '\n';
-  const a = document.createElement('a'); a.href = URL.createObjectURL(new Blob([out], { type: 'text/csv' })); a.download = 'california-food-insufficiency-2024.csv'; a.click();
-});
+
+// ---- Downloads: an Excel file with the sources on its first sheet, or a ZIP with the CSV and its sources ----
+async function download(kind, name, csv) {
+  const get = async (file) => { const res = await fetch(`data/${file}`, { cache: 'no-cache' }); if (!res.ok) throw new Error(`${file}: ${res.status}`); return res; };
+  const all = await (await get('sources.json')).json(), { title, about, sources } = all.files[name];
+  Downloads.save(kind, name, csv ?? await (await get(name + '.csv')).text(), { title, page: all.page, cite: all.cite, license: all.license, about: [...about, ...all.about],
+    sources: sources.map((s) => [s.used_for, s.owner, s.source, s.link, s.license]) });
+}
+// The 2024 survey figures as the charts show them
+const pulseCsv = () => ['table,item,sometimes_millions,often_millions,total_millions', ...pulse.rows.map((r) => ['period ending', r.date, r.sometimes, r.often, r.total].join(',')),
+  ...pulse.groups.map((g) => [g.group, g.name, '', '', g.value / 1e6].join(','))].join('\n') + '\n';
+document.querySelectorAll('button.csv').forEach((b) => b.addEventListener('click', () => {
+  const name = b.dataset.file, survey = name === 'california-food-insufficiency-2024';
+  if (survey && !pulse) return;
+  download(b.dataset.as, name, survey ? pulseCsv() : undefined).catch((e) => { console.error(e); $('#status').textContent = 'The download could not be made. Please try again.'; });
+}));
 Promise.all([load('trend'), load('groups')]).then(([t, g]) => {
   pulse = { rows: t.rows, groups: g.rows };
   drawPulse();

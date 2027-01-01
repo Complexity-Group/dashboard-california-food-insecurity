@@ -1,11 +1,11 @@
-Group,Category,Value,source,gathered_by
-Race,Hispanic or Latino,1759274,US Census Bureau Household Pulse Survey 2024,Complexity Group
-Race,White only,901519,US Census Bureau Household Pulse Survey 2024,Complexity Group
-Race,Black only,284689,US Census Bureau Household Pulse Survey 2024,Complexity Group
-Race,Asian only,344785,US Census Bureau Household Pulse Survey 2024,Complexity Group
-Race,Two or more races,252805,US Census Bureau Household Pulse Survey 2024,Complexity Group
-Age,18-24,174242,US Census Bureau Household Pulse Survey 2024,Complexity Group
-Age,25-39,1199405,US Census Bureau Household Pulse Survey 2024,Complexity Group
-Age,40-54,1156397,US Census Bureau Household Pulse Survey 2024,Complexity Group
-Age,55-64,702652,US Census Bureau Household Pulse Survey 2024,Complexity Group
-Age,65 and above,310374,US Census Bureau Household Pulse Survey 2024,Complexity Group
+Group,Category,Value
+Race,Hispanic or Latino,1759274
+Race,White only,901519
+Race,Black only,284689
+Race,Asian only,344785
+Race,Two or more races,252805
+Age,18-24,174242
+Age,25-39,1199405
+Age,40-54,1156397
+Age,55-64,702652
+Age,65 and above,310374
