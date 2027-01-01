@@ -8,7 +8,7 @@
 <link rel="icon" type="image/svg+xml" sizes="any" href="/icon.svg">
 <link rel="canonical" href="https://www.complexitygroup.org/dashboard-california-food-insecurity/">
 <meta name="description" content="What has changed since 2019 in five factors behind food insecurity, for California and each of its 58 counties, and who did not have enough to eat in 2024.">
-<link rel="stylesheet" href="styles.css?v=20270101dl">
+<link rel="stylesheet" href="styles.css?v=text12">
 </head>
 <body>
 <a class="site-skip" href="#main">Skip to the page</a>
@@ -17,11 +17,11 @@
 <nav aria-label="Main"><a href="/#about">About</a><a href="/#approach">Approach</a><a href="/#projects">Projects</a><a href="/newsletter/">Newsletter</a><a href="/contact/">Contact</a><a class="give" href="/donate/">Donate <svg viewBox="0 0 12 12" aria-hidden="true"><path d="M2 10L10 2M4 2H10V8"/></svg></a></nav>
 </div></header>
 <div class="top"><div class="bar"><a class="mark" href="#title">California's Food Insecurity</a><nav aria-label="Page sections"><a href="#factors">Factors</a><a href="#counties">Counties</a><a href="#outcome">Outcome</a><a href="#trend">Who</a><a href="#data">Data</a><a href="#cite">Cite</a></nav></div></div>
+<main id="main">
 <header class="hero w">
 <h1 id="title"><span>California's</span><span class="it">Food Insecurity</span></h1>
 <p>What has changed since 2019 in rent, poverty, unemployment, CalFresh, and the cost of food, statewide and in each of the 58 counties, and who did not have enough to eat in 2024.</p>
 </header>
-<main id="main">
 <div class="line"></div>
 <div class="intro w">
 <p class="eyebrow">2019 to 2025</p>
@@ -30,7 +30,7 @@
 </div>
 <div class="frame">
 <section class="kpis line" id="kpis"></section>
-<section class="sec line" id="factors"><div class="hd"><p class="eyebrow"><b>01</b>Factors</p><h2>Five factors, <span class="rn">California</span></h2><p class="sub">Choose the state or a county. The map and the table below follow your choices.</p></div><div class="bd"><div class="pick"><label>Place<select id="place"></select></label></div><div class="tblwrap"><table id="t-place"></table></div><p class="note" id="recent" aria-live="polite"></p></div><a class="up" href="#top">Back to top <svg class="arrow" viewBox="0 0 12 12" aria-hidden="true"><path d="M6 11V1M2 5L6 1L10 5"/></svg></a></section>
+<section class="sec line" id="factors"><div class="hd"><p class="eyebrow"><b>01</b>Factors</p><h2>Five factors, <span class="rn">California</span></h2><p class="sub">Choose the state or a county. The map and the table below follow your choices.</p></div><div class="bd"><div class="pick"><label>Place<select id="place"></select></label></div><div class="tblwrap" tabindex="0"><table id="t-place"></table></div><p class="note" id="recent" aria-live="polite"></p></div><a class="up" href="#top">Back to top <svg class="arrow" viewBox="0 0 12 12" aria-hidden="true"><path d="M6 11V1M2 5L6 1L10 5"/></svg></a></section>
 <section class="sec line"><div class="hd"><p class="eyebrow"><b>02</b>Factors</p><h2>How many counties worsened</h2><p class="sub">The 58 counties, by direction of change from 2019 to 2025.</p><div class="key"><span><i style="background:var(--worse)"></i>Worsened</span><span><i style="background:var(--same)"></i>No clear change</span><span><i style="background:var(--better)"></i>Improved</span><span><i class="none"></i>No data</span></div></div><div class="bd split" id="split"></div><a class="up" href="#top">Back to top <svg class="arrow" viewBox="0 0 12 12" aria-hidden="true"><path d="M6 11V1M2 5L6 1L10 5"/></svg></a></section>
 <section class="sec line" id="counties"><div class="hd"><p class="eyebrow"><b>03</b>Counties</p><h2>Where it changed</h2><p class="sub">Select a county on the map to see its figures above.</p><div class="pick"><label>Factor<select id="factor"></select></label></div><div class="key" id="map-key" style="margin-top:20px"></div></div><div class="bd"><div id="map"></div></div><a class="up" href="#top">Back to top <svg class="arrow" viewBox="0 0 12 12" aria-hidden="true"><path d="M6 11V1M2 5L6 1L10 5"/></svg></a></section>
 <section class="sec line"><div class="hd"><p class="eyebrow"><b>04</b>Counties</p><h2>All counties</h2><p class="sub">Change from 2019 to 2025, sorted by the factor chosen for the map.</p><p class="sub">● worsened &nbsp; ○ improved<br>No symbol: no clear change<br>* Small county without a yearly survey. Its rent burden and poverty changes are much less certain.</p></div><div class="bd"><div class="tblwrap long" tabindex="0" role="region" aria-label="All counties"><table id="t-counties"></table></div></div><a class="up" href="#top">Back to top <svg class="arrow" viewBox="0 0 12 12" aria-hidden="true"><path d="M6 11V1M2 5L6 1L10 5"/></svg></a></section>
@@ -43,10 +43,9 @@
 <section class="sec line"><div class="hd"><p class="eyebrow"><b>08</b>Who</p><h2>By race and ethnicity</h2><p class="sub">Adults who sometimes or often did not have enough to eat, August 20 to September 16, 2024.</p></div><div class="bd"><div id="g-race"></div></div><a class="up" href="#top">Back to top <svg class="arrow" viewBox="0 0 12 12" aria-hidden="true"><path d="M6 11V1M2 5L6 1L10 5"/></svg></a></section>
 <section class="sec line"><div class="hd"><p class="eyebrow"><b>09</b>Who</p><h2>By age</h2><p class="sub">The same adults and period, by age group.</p></div><div class="bd"><div id="g-age"></div></div><a class="up" href="#top">Back to top <svg class="arrow" viewBox="0 0 12 12" aria-hidden="true"><path d="M6 11V1M2 5L6 1L10 5"/></svg></a></section>
 </div>
-<section class="sec line" id="data"><div class="hd"><p class="eyebrow"><b>10</b>Data</p><h2>Download the figures</h2><p class="sub">Every figure on this page, with its sources, as Excel or CSV files.</p></div><div class="bd"><div class="get"><p>Five factors, California and 58 counties <button aria-label="Five factors, California and 58 counties, Excel file with sources" class="csv" data-as="xlsx" data-file="county_tracker" type="button">Excel</button> <button aria-label="Five factors, California and 58 counties, CSV and sources in a ZIP file" class="csv" data-as="zip" data-file="county_tracker" type="button">CSV (ZIP)</button></p><p>Grocery prices by area <button aria-label="Grocery prices by area, Excel file with sources" class="csv" data-as="xlsx" data-file="food_prices" type="button">Excel</button> <button aria-label="Grocery prices by area, CSV and sources in a ZIP file" class="csv" data-as="zip" data-file="food_prices" type="button">CSV (ZIP)</button></p><p>Food insecurity among low-income adults <button aria-label="Food insecurity among low-income adults, Excel file with sources" class="csv" data-as="xlsx" data-file="chis" type="button">Excel</button> <button aria-label="Food insecurity among low-income adults, CSV and sources in a ZIP file" class="csv" data-as="zip" data-file="chis" type="button">CSV (ZIP)</button></p><p>Adults without enough to eat, 2024 <button aria-label="Adults without enough to eat, 2024, Excel file with sources" class="csv" data-as="xlsx" data-file="california-food-insufficiency-2024" type="button">Excel</button> <button aria-label="Adults without enough to eat, 2024, CSV and sources in a ZIP file" class="csv" data-as="zip" data-file="california-food-insufficiency-2024" type="button">CSV (ZIP)</button></p></div><p class="status" id="status" role="status">Loading data</p><p class="status" id="pulse-status" role="status"></p><div class="tblwrap"><table id="tbl"></table></div></div><a class="up" href="#top">Back to top <svg class="arrow" viewBox="0 0 12 12" aria-hidden="true"><path d="M6 11V1M2 5L6 1L10 5"/></svg></a></section>
+<section class="sec line" id="data"><div class="hd"><p class="eyebrow"><b>10</b>Data</p><h2>Download the figures</h2><p class="sub">Every figure on this page, with its sources, as Excel or CSV files.</p></div><div class="bd"><div class="get"><p>Five factors, California and 58 counties <button aria-label="Five factors, California and 58 counties, Excel file with sources" class="csv" data-as="xlsx" data-file="county_tracker" type="button">Excel</button> <button aria-label="Five factors, California and 58 counties, CSV and sources in a ZIP file" class="csv" data-as="zip" data-file="county_tracker" type="button">CSV (ZIP)</button></p><p>Grocery prices by area <button aria-label="Grocery prices by area, Excel file with sources" class="csv" data-as="xlsx" data-file="food_prices" type="button">Excel</button> <button aria-label="Grocery prices by area, CSV and sources in a ZIP file" class="csv" data-as="zip" data-file="food_prices" type="button">CSV (ZIP)</button></p><p>Food insecurity among low-income adults <button aria-label="Food insecurity among low-income adults, Excel file with sources" class="csv" data-as="xlsx" data-file="chis" type="button">Excel</button> <button aria-label="Food insecurity among low-income adults, CSV and sources in a ZIP file" class="csv" data-as="zip" data-file="chis" type="button">CSV (ZIP)</button></p><p>Adults without enough to eat, 2024 <button aria-label="Adults without enough to eat, 2024, Excel file with sources" class="csv" data-as="xlsx" data-file="california-food-insufficiency-2024" type="button">Excel</button> <button aria-label="Adults without enough to eat, 2024, CSV and sources in a ZIP file" class="csv" data-as="zip" data-file="california-food-insufficiency-2024" type="button">CSV (ZIP)</button></p></div><p class="status" id="status" role="status">Loading data</p><p class="status" id="pulse-status" role="status"></p><div class="tblwrap" tabindex="0"><table id="tbl"></table></div></div><a class="up" href="#top">Back to top <svg class="arrow" viewBox="0 0 12 12" aria-hidden="true"><path d="M6 11V1M2 5L6 1L10 5"/></svg></a></section>
 </div>
 <div class="end line"></div>
-</main>
 <footer>
 <dl class="frame">
 <div class="f line"><dt>How to read this</dt><dd><ul>
@@ -81,6 +80,7 @@
 </dl>
 <div class="end line"></div>
 </footer>
+</main>
 <footer class="cgf">
 <div class="cgf-box"><div class="cgf-logo"><a href="/"><img src="/logo.svg" width="82" height="82" alt=""><span>Complexity<br>Group</span></a></div>
 <div class="cgf-cols"><p>Accelerating social and environmental sustainability through research, implementation, and education.</p>
@@ -89,7 +89,7 @@
 <div class="cgf-end"><span>© 2024–<span class="cgf-year">2026</span> Complexity Group. <span class="cgf-ein">EIN 41-3439836</span> <a class="cgf-ein" href="/privacy/">Privacy</a></span><a href="#top">Back to top <svg viewBox="0 0 12 12" aria-hidden="true"><path d="M6 11V1M2 5L6 1L10 5"/></svg></a></div></div>
 </footer>
 <script>document.querySelector(".cgf-year").textContent=Math.max(2026,new Date().getFullYear())</script>
-<div id="tip" role="tooltip"></div>
+<div id="tip"></div>
 <noscript>This page needs JavaScript.</noscript>
 <script src="downloads.js?v=20270101"></script>
 <script src="app.js?v=20270101dl"></script>
