@@ -85,7 +85,7 @@ The files that `11_status.py` and `14_status_official.py` write to `out/` also h
 
 ## Research methods disclosure
 
-During the preparation of this page, Complexity Group used Claude (Claude Opus 5.6, Anthropic) to assist with choosing and processing the data, building and testing the statistical model, designing the page layout and charts, writing the code, and drafting the explanatory text. After using this tool, Complexity Group reviewed, edited, and validated all code and outputs and takes full responsibility for the final product.
+Complexity Group used Claude (Opus 5.6, Anthropic) to create the current 2.0 version of the dashboard.
 
 ## License
 

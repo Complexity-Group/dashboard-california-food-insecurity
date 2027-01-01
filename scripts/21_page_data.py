@@ -12,6 +12,16 @@ prices = pd.read_csv(f'{OUT}/food_prices_metro.csv', index_col=0)
 prices.index.name = 'area'
 prices.round(1).to_csv(f'{DATA}/food_prices.csv')
 
+# Every file offered for download names the original source and who gathered it. No value may contain a comma: app.js splits on commas.
+def credit(name, **columns):
+    with open(f'{DATA}/{name}') as f:
+        head, *lines = f.read().splitlines()
+    with open(f'{DATA}/{name}', 'w') as f:
+        f.write(','.join([head, *columns]) + '\n' + ''.join(','.join([line, *columns.values()]) + '\n' for line in lines))
+credit('county_tracker.csv', source='US Census Bureau American Community Survey; California Employment Development Department; California Department of Social Services; US Bureau of Labor Statistics', gathered_by='Complexity Group')
+credit('food_prices.csv', source='US Bureau of Labor Statistics Consumer Price Index (food at home)', gathered_by='Complexity Group')
+credit('chis.csv', original_source='UCLA Center for Health Policy Research California Health Interview Survey', gathered_by='Complexity Group')
+
 a, b = radians(34), radians(40.5)
 n = (sin(a) + sin(b)) / 2
 c = cos(a) ** 2 + 2 * n * sin(a)
