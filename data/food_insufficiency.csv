@@ -1,10 +1,10 @@
-date,often_not_enough_millions,often_not_enough_trend_millions,sometimes_not_enough_millions,sometimes_not_enough_trend_millions,food_insufficient_total_millions
-2024-02-05,0.658,,2.577,,3.235
-2024-03-04,0.738,,1.844,,2.582
-2024-04-01,0.611,0.669,1.699,2.040,2.311
-2024-04-29,0.503,0.617,1.873,1.805,2.376
-2024-05-27,0.762,0.626,2.390,1.988,3.153
-2024-06-24,0.617,0.627,2.209,2.157,2.826
-2024-07-22,0.632,0.670,2.195,2.265,2.826
-2024-08-19,0.837,0.695,2.835,2.413,3.672
-2024-09-16,0.854,0.774,2.689,2.573,3.543
+date,often_not_enough_millions,often_not_enough_trend_millions,sometimes_not_enough_millions,sometimes_not_enough_trend_millions,food_insufficient_total_millions,source,gathered_by
+2024-02-05,0.658,,2.577,,3.235,US Census Bureau Household Pulse Survey 2024,Complexity Group
+2024-03-04,0.738,,1.844,,2.582,US Census Bureau Household Pulse Survey 2024,Complexity Group
+2024-04-01,0.611,0.669,1.699,2.040,2.311,US Census Bureau Household Pulse Survey 2024,Complexity Group
+2024-04-29,0.503,0.617,1.873,1.805,2.376,US Census Bureau Household Pulse Survey 2024,Complexity Group
+2024-05-27,0.762,0.626,2.390,1.988,3.153,US Census Bureau Household Pulse Survey 2024,Complexity Group
+2024-06-24,0.617,0.627,2.209,2.157,2.826,US Census Bureau Household Pulse Survey 2024,Complexity Group
+2024-07-22,0.632,0.670,2.195,2.265,2.826,US Census Bureau Household Pulse Survey 2024,Complexity Group
+2024-08-19,0.837,0.695,2.835,2.413,3.672,US Census Bureau Household Pulse Survey 2024,Complexity Group
+2024-09-16,0.854,0.774,2.689,2.573,3.543,US Census Bureau Household Pulse Survey 2024,Complexity Group

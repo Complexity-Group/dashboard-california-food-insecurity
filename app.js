@@ -241,8 +241,9 @@ function drawPulse() {
 }
 $('#csv').addEventListener('click', () => {
   if (!pulse) return;
-  const out = ['table,item,sometimes_millions,often_millions,total_millions', ...pulse.rows.map((r) => ['period ending', r.date, r.sometimes, r.often, r.total].join(',')),
-    ...pulse.groups.map((g) => [g.group, g.name, '', '', g.value / 1e6].join(','))].join('\n') + '\n';
+  const credit = ['US Census Bureau Household Pulse Survey 2024', 'Complexity Group'];
+  const out = ['table,item,sometimes_millions,often_millions,total_millions,source,gathered_by', ...pulse.rows.map((r) => ['period ending', r.date, r.sometimes, r.often, r.total, ...credit].join(',')),
+    ...pulse.groups.map((g) => [g.group, g.name, '', '', g.value / 1e6, ...credit].join(','))].join('\n') + '\n';
   const a = document.createElement('a'); a.href = URL.createObjectURL(new Blob([out], { type: 'text/csv' })); a.download = 'california-food-insufficiency-2024.csv'; a.click();
 });
 Promise.all([load('trend'), load('groups')]).then(([t, g]) => {
