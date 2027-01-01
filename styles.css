@@ -96,7 +96,7 @@ td.worsened::before{content:"\25CF\00A0"}td.improved::before{content:"\25CB\00A0
 .long{max-height:640px;overflow:auto;margin-top:0}.long thead th{position:sticky;top:0;background:var(--page);z-index:1;box-shadow:inset 0 -1px var(--rule)}.long tbody th{cursor:pointer}
 .long:focus-visible{outline:3px solid var(--focus);outline-offset:4px}
 .chart .ln{fill:none;stroke:var(--worse);stroke-width:2;stroke-linejoin:round;stroke-linecap:round}.chart .pt{fill:var(--worse);stroke:var(--page);stroke-width:2}
-.get{display:flex;flex-direction:column;align-items:flex-start;gap:12px}
+.get{display:flex;flex-direction:column;align-items:flex-start;gap:12px}.get p{margin:0;font:400 .84rem/1.6 var(--sans);color:var(--ink2)}.get .csv{margin-left:12px}
 footer dd ul{margin:0 0 14px;padding-left:18px;max-width:76ch}footer dd li{margin-bottom:8px}
 @media(min-width:1001px){.tblwrap th[scope=row]{white-space:nowrap}}
 @media(max-width:760px){.kpi .n{font-size:.92rem}}

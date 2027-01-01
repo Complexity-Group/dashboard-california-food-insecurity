@@ -8,7 +8,7 @@
 <link rel="icon" type="image/svg+xml" sizes="any" href="/icon.svg">
 <link rel="canonical" href="https://www.complexitygroup.org/dashboard-california-food-insecurity/">
 <meta name="description" content="What has changed since 2019 in five factors behind food insecurity, for California and each of its 58 counties, and who did not have enough to eat in 2024.">
-<link rel="stylesheet" href="styles.css?v=20261230site">
+<link rel="stylesheet" href="styles.css?v=20270101dl">
 </head>
 <body>
 <a class="site-skip" href="#main">Skip to the page</a>
@@ -43,7 +43,7 @@
 <section class="sec line"><div class="hd"><p class="eyebrow"><b>08</b>Who</p><h2>By race and ethnicity</h2><p class="sub">Adults who sometimes or often did not have enough to eat, August 20 to September 16, 2024.</p></div><div class="bd"><div id="g-race"></div></div><a class="up" href="#top">Back to top <svg class="arrow" viewBox="0 0 12 12" aria-hidden="true"><path d="M6 11V1M2 5L6 1L10 5"/></svg></a></section>
 <section class="sec line"><div class="hd"><p class="eyebrow"><b>09</b>Who</p><h2>By age</h2><p class="sub">The same adults and period, by age group.</p></div><div class="bd"><div id="g-age"></div></div><a class="up" href="#top">Back to top <svg class="arrow" viewBox="0 0 12 12" aria-hidden="true"><path d="M6 11V1M2 5L6 1L10 5"/></svg></a></section>
 </div>
-<section class="sec line" id="data"><div class="hd"><p class="eyebrow"><b>10</b>Data</p><h2>Download the figures</h2><p class="sub">Every figure on this page, as CSV files.</p></div><div class="bd"><div class="get"><a class="csv" href="data/county_tracker.csv" download>Five factors, California and 58 counties</a><a class="csv" href="data/food_prices.csv" download>Grocery prices by area</a><a class="csv" href="data/chis.csv" download>Food insecurity among low-income adults</a><button class="csv" type="button" id="csv">Adults without enough to eat, 2024</button></div><p class="status" id="status" role="status">Loading data</p><p class="status" id="pulse-status" role="status"></p><div class="tblwrap"><table id="tbl"></table></div></div><a class="up" href="#top">Back to top <svg class="arrow" viewBox="0 0 12 12" aria-hidden="true"><path d="M6 11V1M2 5L6 1L10 5"/></svg></a></section>
+<section class="sec line" id="data"><div class="hd"><p class="eyebrow"><b>10</b>Data</p><h2>Download the figures</h2><p class="sub">Every figure on this page, with its sources, as Excel or CSV files.</p></div><div class="bd"><div class="get"><p>Five factors, California and 58 counties <button aria-label="Five factors, California and 58 counties, Excel file with sources" class="csv" data-as="xlsx" data-file="county_tracker" type="button">Excel</button> <button aria-label="Five factors, California and 58 counties, CSV and sources in a ZIP file" class="csv" data-as="zip" data-file="county_tracker" type="button">CSV (ZIP)</button></p><p>Grocery prices by area <button aria-label="Grocery prices by area, Excel file with sources" class="csv" data-as="xlsx" data-file="food_prices" type="button">Excel</button> <button aria-label="Grocery prices by area, CSV and sources in a ZIP file" class="csv" data-as="zip" data-file="food_prices" type="button">CSV (ZIP)</button></p><p>Food insecurity among low-income adults <button aria-label="Food insecurity among low-income adults, Excel file with sources" class="csv" data-as="xlsx" data-file="chis" type="button">Excel</button> <button aria-label="Food insecurity among low-income adults, CSV and sources in a ZIP file" class="csv" data-as="zip" data-file="chis" type="button">CSV (ZIP)</button></p><p>Adults without enough to eat, 2024 <button aria-label="Adults without enough to eat, 2024, Excel file with sources" class="csv" data-as="xlsx" data-file="california-food-insufficiency-2024" type="button">Excel</button> <button aria-label="Adults without enough to eat, 2024, CSV and sources in a ZIP file" class="csv" data-as="zip" data-file="california-food-insufficiency-2024" type="button">CSV (ZIP)</button></p></div><p class="status" id="status" role="status">Loading data</p><p class="status" id="pulse-status" role="status"></p><div class="tblwrap"><table id="tbl"></table></div></div><a class="up" href="#top">Back to top <svg class="arrow" viewBox="0 0 12 12" aria-hidden="true"><path d="M6 11V1M2 5L6 1L10 5"/></svg></a></section>
 </div>
 <div class="end line"></div>
 </main>
@@ -91,7 +91,8 @@
 <script>document.querySelector(".cgf-year").textContent=Math.max(2026,new Date().getFullYear())</script>
 <div id="tip" role="tooltip"></div>
 <noscript>This page needs JavaScript.</noscript>
-<script src="app.js?v=20261231a"></script>
+<script src="downloads.js?v=20270101"></script>
+<script src="app.js?v=20270101dl"></script>
 <!-- Counts visits. The file is in the main site's repository. -->
 <script src="/analytics.js" async></script>
 </body>
