@@ -83,7 +83,7 @@ The files that `11_status.py` and `14_status_official.py` write to `out/` also h
 
 > Complexity Group. (2026). *California's Food Insecurity* [Interactive dashboard]. https://www.complexitygroup.org/dashboard-california-food-insecurity/
 
-## Acknowledgments
+## Acknowledgements
 
 Complexity Group used Claude (Opus 5.6, Anthropic) to create the current 2.0 version of the dashboard.
 
