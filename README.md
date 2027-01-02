@@ -79,6 +79,10 @@ The files that `11_status.py` and `14_status_official.py` write to `out/` also h
 
 **Developer:** [Sedin Basic](https://www.linkedin.com/in/sedinbasic/)
 
+## Principal Investigator
+
+[Dr. Garry Sotnik](https://www.linkedin.com/in/garry-sotnik/), shown with photo at the top of the page.
+
 ## How to cite
 
 > Complexity Group. (2026). *California's Food Insecurity* [Interactive dashboard]. https://www.complexitygroup.org/dashboard-california-food-insecurity/
