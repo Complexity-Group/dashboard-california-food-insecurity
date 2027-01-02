@@ -260,3 +260,8 @@ Promise.all([load('trend'), load('groups')]).then(([t, g]) => {
   drawPulse();
   $('#pulse-status').textContent = t.live && g.live ? 'The 2024 survey figures are read from the Google Sheet.' : 'The Google Sheet could not be reached. The 2024 survey figures are from the saved copy.';
 }).catch((e) => { console.error(e); $('#pulse-status').textContent = $('#pulse-note').textContent = 'The 2024 survey figures could not be loaded. Please try again later.'; });
+
+// Introduction text: four lines or fewer stay in the first column; longer text runs in two.
+function fitIntro(c){c.classList.add('one');let n=0;for(const p of c.children)n+=Math.round(p.offsetHeight/parseFloat(getComputedStyle(p).lineHeight));c.classList.toggle('one',n<=4)}
+const introSizes=new ResizeObserver(es=>requestAnimationFrame(()=>es.forEach(e=>fitIntro(e.target))));
+document.querySelectorAll('.intro .cols').forEach(c=>introSizes.observe(c));

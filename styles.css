@@ -168,3 +168,12 @@ html{scroll-padding-top:63px}main [id][id]{scroll-margin-top:0!important}
 /* Principal Investigator, under the introduction */
 .pi{display:grid;grid-template-columns:64px 1fr;column-gap:14px;align-items:center;margin-top:20px}.pi a{display:contents}.pi img{grid-row:1/3;width:64px;height:64px;border-radius:50%;object-fit:cover}.pi a span{align-self:end;font-size:1.12rem;line-height:1.3;text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:3px}.pi a:focus-visible span{outline:3px solid var(--focus);outline-offset:4px}
 .pi .role{grid-column:2;align-self:start;margin:0;font:500 .84rem/1.4 var(--sans);letter-spacing:0;text-transform:none;color:var(--ink2)}
+
+/* Intro: heading on top, text in two columns below */
+.intro h2.big{max-width:none}
+.intro .cols{columns:2;column-gap:56px;margin-top:24px}
+.intro .cols>p{color:var(--ink2);font-size:1.08rem;max-width:none}.intro .cols>p:first-child{margin-top:0}
+@media(max-width:860px){.intro .cols{columns:1}}
+/* Four lines or fewer: first column only */
+.intro .cols.one{columns:1}.intro .cols.one>p{max-width:calc(50% - 28px)}
+@media(max-width:860px){.intro .cols.one>p{max-width:none}}
